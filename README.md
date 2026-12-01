@@ -7,14 +7,14 @@
 
 <img src="assets/hero.gif" width="100%" alt="Abhishek Singh. GPU and CPU performance, compilers, AI integration, physical AI." />
 
-<p align="center"><sub>Pune, IN · B.Tech, class of 2027 · Honors in Embedded Systems · DD Robocon 2026 National Finalist · open to compiler and performance or FDE/SDE internships</sub></p>
+<h4 align="center">Open to internships &amp; graduate roles · AI integration / forward-deployed engineering (FDE) · GPU &amp; CPU performance · compilers</h4>
 
 <h1 align="center">
   <a href="https://abhishek--singh.pages.dev">Portfolio site ↗</a>
   &nbsp;·&nbsp;
-  <a href="https://cal.com/abhishek-singh-w06otz/15-min-intro-call">Book a Google Meet ↗</a>
+  <a href="https://cal.com/abhishek-singh-w06otz/15-min-intro-call">Book an internship / interview call ↗</a>
 </h1>
-<p align="center"><b>abhishek--singh.pages.dev</b> · projects, demos and results &nbsp;|&nbsp; <b>15 or 30 min</b>, pick any free slot</p>
+<p align="center"><b>abhishek--singh.pages.dev</b> · projects, demos and results &nbsp;|&nbsp; <b>15 or 30 min Google Meet</b> for internship, interview or project talks</p>
 
 ## Work & Experience
 
@@ -371,7 +371,7 @@ B.Tech, Robotics & Automation Engineering (Honors: **Embedded Systems**) · CGPA
 
 **Email:** abhishekp135531@gmail.com
 
-<h1 align="center"><a href="https://abhishek--singh.pages.dev">Portfolio site ↗</a> &nbsp;·&nbsp; <a href="https://cal.com/abhishek-singh-w06otz/15-min-intro-call">Book a Google Meet ↗</a></h1>
+<h1 align="center"><a href="https://abhishek--singh.pages.dev">Portfolio site ↗</a> &nbsp;·&nbsp; <a href="https://cal.com/abhishek-singh-w06otz/15-min-intro-call">Book an internship / interview call ↗</a></h1>
 
 [Email](mailto:abhishekp135531@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abhishek-singh-a2003b287/) · [GitHub](https://github.com/Fe3w) · [LeetCode](https://leetcode.com/u/Abhishek_P_S_/) · [X](https://x.com/Fe3ws_)
 
