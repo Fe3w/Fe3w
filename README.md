@@ -9,11 +9,12 @@
 
 <p align="center"><sub>Pune, IN · B.Tech, class of 2027 · Honors in Embedded Systems · DD Robocon 2026 National Finalist · open to compiler and performance or FDE/SDE internships</sub></p>
 
-<p align="center">
-  <a href="https://abhishek--singh.pages.dev"><b>Portfolio: abhishek--singh.pages.dev</b></a>
+<h1 align="center">
+  <a href="https://abhishek--singh.pages.dev">Portfolio site ↗</a>
   &nbsp;·&nbsp;
-  <a href="https://cal.com/abhishek-singh-w06otz/15-min-intro-call"><b>Book a Google Meet (15 or 30 min)</b></a>
-</p>
+  <a href="https://cal.com/abhishek-singh-w06otz/15-min-intro-call">Book a Google Meet ↗</a>
+</h1>
+<p align="center"><b>abhishek--singh.pages.dev</b> · projects, demos and results &nbsp;|&nbsp; <b>15 or 30 min</b>, pick any free slot</p>
 
 ## Work & Experience
 
@@ -370,7 +371,7 @@ B.Tech, Robotics & Automation Engineering (Honors: **Embedded Systems**) · CGPA
 
 **Email:** abhishekp135531@gmail.com
 
-**[Portfolio site](https://abhishek--singh.pages.dev)** · **[Book a Google Meet (15 or 30 min)](https://cal.com/abhishek-singh-w06otz/15-min-intro-call)**
+<h1 align="center"><a href="https://abhishek--singh.pages.dev">Portfolio site ↗</a> &nbsp;·&nbsp; <a href="https://cal.com/abhishek-singh-w06otz/15-min-intro-call">Book a Google Meet ↗</a></h1>
 
 [Email](mailto:abhishekp135531@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abhishek-singh-a2003b287/) · [GitHub](https://github.com/Fe3w) · [LeetCode](https://leetcode.com/u/Abhishek_P_S_/) · [X](https://x.com/Fe3ws_)
 
