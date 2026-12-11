@@ -1,0 +1,96 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 640' width='1000' height='640' role='img'>
+<title>AI research agent and voice notes: architecture (Dec 2026)</title><desc>Phone capture, end-to-end encrypted Drive mailbox, local Whisper and LLM on an 8 GB GPU, own laptop web app with a versioned knowledge graph, and a research agent that emails cited PDF reports.</desc>
+<defs><marker id='a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#1f2933'/></marker></defs>
+<rect x='0.5' y='0.5' width='999' height='639' rx='10' fill='#fcfcfb' stroke='#e3e3e1'/>
+<text x='28' y='40' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='18' font-weight='600' fill='#0b0b0b'>AI research agent and voice notes: architecture (Dec 2026)</text>
+<rect x='28' y='82' width='224' height='86' rx='8' fill='#ffffff' stroke='#c9ced6' stroke-width='1.5'/>
+<text x='140.0' y='115.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='14.5' font-weight='600' fill='#0b0b0b' letter-spacing='0'>Android app</text>
+<text x='140.0' y='134.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='12' font-weight='400' fill='#52606d' letter-spacing='0'>voice or typed, offline-first</text>
+<text x='140.0' y='149.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='12' font-weight='400' fill='#52606d' letter-spacing='0'>Kotlin · Compose</text>
+<rect x='268' y='82' width='224' height='86' rx='8' fill='#ffffff' stroke='#c9ced6' stroke-width='1.5'/>
+<text x='380.0' y='115.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='14.5' font-weight='600' fill='#0b0b0b' letter-spacing='0'>End-to-end encryption</text>
+<text x='380.0' y='134.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='12' font-weight='400' fill='#52606d' letter-spacing='0'>AES-256-GCM per object</text>
+<text x='380.0' y='149.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='12' font-weight='400' fill='#52606d' letter-spacing='0'>key shared by QR</text>
+<rect x='508' y='82' width='224' height='86' rx='8' fill='#e8eefc' stroke='#1d4ed8' stroke-width='1.5'/>
+<text x='620.0' y='115.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='14.5' font-weight='600' fill='#0b0b0b' letter-spacing='0'>Google Drive app folder</text>
+<text x='620.0' y='134.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='12' font-weight='400' fill='#1e3a8a' letter-spacing='0'>serverless mailbox</text>
+<text x='620.0' y='149.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='12' font-weight='400' fill='#1e3a8a' letter-spacing='0'>changes feed · OAuth</text>
+<rect x='748' y='82' width='224' height='86' rx='8' fill='#ffffff' stroke='#c9ced6' stroke-width='1.5'/>
+<text x='860.0' y='115.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='14.5' font-weight='600' fill='#0b0b0b' letter-spacing='0'>Laptop sync</text>
+<text x='860.0' y='134.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='12' font-weight='400' fill='#52606d' letter-spacing='0'>skips unchanged records</text>
+<text x='860.0' y='149.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='12' font-weight='400' fill='#52606d' letter-spacing='0'>UUIDv7 = no duplicates</text>
+<rect x='28' y='220' width='224' height='86' rx='8' fill='#ffffff' stroke='#c9ced6' stroke-width='1.5'/>
+<text x='140.0' y='253.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='14.5' font-weight='600' fill='#0b0b0b' letter-spacing='0'>Speech-to-text</text>
+<text x='140.0' y='272.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='12' font-weight='400' fill='#52606d' letter-spacing='0'>Whisper turbo, int8</text>
+<text x='140.0' y='287.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='12' font-weight='400' fill='#52606d' letter-spacing='0'>project names as hotwords</text>
+<rect x='268' y='220' width='224' height='86' rx='8' fill='#e8eefc' stroke='#1d4ed8' stroke-width='1.5'/>
+<text x='380.0' y='253.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='14.5' font-weight='600' fill='#0b0b0b' letter-spacing='0'>Local LLM (Ollama)</text>
+<text x='380.0' y='272.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='12' font-weight='400' fill='#1e3a8a' letter-spacing='0'>English / Hindi → English</text>
+<text x='380.0' y='287.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='12' font-weight='400' fill='#1e3a8a' letter-spacing='0'>title · summary · actions</text>
+<rect x='508' y='220' width='224' height='86' rx='8' fill='#ffffff' stroke='#c9ced6' stroke-width='1.5'/>
+<text x='620.0' y='253.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='14.5' font-weight='600' fill='#0b0b0b' letter-spacing='0'>Grounding check</text>
+<text x='620.0' y='272.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='12' font-weight='400' fill='#52606d' letter-spacing='0'>every item quotes</text>
+<text x='620.0' y='287.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='12' font-weight='400' fill='#52606d' letter-spacing='0'>your own words</text>
+<rect x='748' y='220' width='224' height='86' rx='8' fill='#ffffff' stroke='#c9ced6' stroke-width='1.5'/>
+<text x='860.0' y='253.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='14.5' font-weight='600' fill='#0b0b0b' letter-spacing='0'>Note store</text>
+<text x='860.0' y='272.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='12' font-weight='400' fill='#52606d' letter-spacing='0'>files + SQLite</text>
+<text x='860.0' y='287.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='12' font-weight='400' fill='#52606d' letter-spacing='0'>raw audio never changed</text>
+<rect x='28' y='358' width='224' height='86' rx='8' fill='#16181d' stroke='#16181d' stroke-width='1.5'/>
+<text x='140.0' y='391.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='14.5' font-weight='600' fill='#ffffff' letter-spacing='0'>Back on the phone</text>
+<text x='140.0' y='410.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='12' font-weight='400' fill='#c9d1d9' letter-spacing='0'>title in ~29 s (median)</text>
+<text x='140.0' y='425.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='12' font-weight='400' fill='#c9d1d9' letter-spacing='0'>results, drafts, reports</text>
+<rect x='268' y='358' width='224' height='86' rx='8' fill='#ffffff' stroke='#c9ced6' stroke-width='1.5'/>
+<text x='380.0' y='391.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='14.5' font-weight='600' fill='#0b0b0b' letter-spacing='0'>Laptop web app</text>
+<text x='380.0' y='410.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='12' font-weight='400' fill='#52606d' letter-spacing='0'>Preact · live updates (SSE)</text>
+<text x='380.0' y='425.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='12' font-weight='400' fill='#52606d' letter-spacing='0'>notes from Chrome too</text>
+<rect x='508' y='358' width='224' height='86' rx='8' fill='#e8eefc' stroke='#1d4ed8' stroke-width='1.5'/>
+<text x='620.0' y='391.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='14.5' font-weight='600' fill='#0b0b0b' letter-spacing='0'>Knowledge graph</text>
+<text x='620.0' y='410.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='12' font-weight='400' fill='#1e3a8a' letter-spacing='0'>append-only, named versions</text>
+<text x='620.0' y='425.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='12' font-weight='400' fill='#1e3a8a' letter-spacing='0'>you approve AI suggestions</text>
+<rect x='748' y='358' width='224' height='86' rx='8' fill='#ffffff' stroke='#c9ced6' stroke-width='1.5'/>
+<text x='860.0' y='391.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='14.5' font-weight='600' fill='#0b0b0b' letter-spacing='0'>Export &amp; read aloud</text>
+<text x='860.0' y='410.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='12' font-weight='400' fill='#52606d' letter-spacing='0'>PDF · Word · Markdown</text>
+<text x='860.0' y='425.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='12' font-weight='400' fill='#52606d' letter-spacing='0'>threads of follow-up notes</text>
+<rect x='28' y='496' width='224' height='86' rx='8' fill='#ffffff' stroke='#c9ced6' stroke-width='1.5'/>
+<text x='140.0' y='529.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='14.5' font-weight='600' fill='#0b0b0b' letter-spacing='0'>Request check</text>
+<text x='140.0' y='548.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='12' font-weight='400' fill='#52606d' letter-spacing='0'>model + rule must agree</text>
+<text x='140.0' y='563.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='12' font-weight='400' fill='#52606d' letter-spacing='0'>or "Plan &amp; do" button</text>
+<rect x='268' y='496' width='224' height='86' rx='8' fill='#fff1ea' stroke='#d9480f' stroke-width='1.5'/>
+<text x='380.0' y='529.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='14.5' font-weight='600' fill='#0b0b0b' letter-spacing='0'>Research plan</text>
+<text x='380.0' y='548.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='12' font-weight='400' fill='#7c2d12' letter-spacing='0'>brief + checklist</text>
+<text x='380.0' y='563.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='12' font-weight='400' fill='#7c2d12' letter-spacing='0'>approve, hold or cancel</text>
+<rect x='508' y='496' width='224' height='86' rx='8' fill='#e8eefc' stroke='#1d4ed8' stroke-width='1.5'/>
+<text x='620.0' y='529.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='14.5' font-weight='600' fill='#0b0b0b' letter-spacing='0'>Agent rounds</text>
+<text x='620.0' y='548.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='12' font-weight='400' fill='#1e3a8a' letter-spacing='0'>search · read · draft</text>
+<text x='620.0' y='563.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='12' font-weight='400' fill='#1e3a8a' letter-spacing='0'>gap check, then widen</text>
+<rect x='748' y='496' width='224' height='86' rx='8' fill='#16181d' stroke='#16181d' stroke-width='1.5'/>
+<text x='860.0' y='529.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='14.5' font-weight='600' fill='#ffffff' letter-spacing='0'>Cited PDF report</text>
+<text x='860.0' y='548.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='12' font-weight='400' fill='#c9d1d9' letter-spacing='0'>every table cell cited</text>
+<text x='860.0' y='563.0' text-anchor='middle' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='12' font-weight='400' fill='#c9d1d9' letter-spacing='0'>emailed to me only</text>
+<path d='M252,125.0 H266' fill='none' stroke='#1f2933' stroke-width='1.6' marker-end='url(#a)'/>
+<path d='M492,125.0 H506' fill='none' stroke='#1f2933' stroke-width='1.6' marker-end='url(#a)'/>
+<path d='M732,125.0 H746' fill='none' stroke='#1f2933' stroke-width='1.6' marker-end='url(#a)'/>
+<path d='M252,263.0 H266' fill='none' stroke='#1f2933' stroke-width='1.6' marker-end='url(#a)'/>
+<path d='M492,263.0 H506' fill='none' stroke='#1f2933' stroke-width='1.6' marker-end='url(#a)'/>
+<path d='M732,263.0 H746' fill='none' stroke='#1f2933' stroke-width='1.6' marker-end='url(#a)'/>
+<path d='M252,401.0 H266' fill='none' stroke='#1f2933' stroke-width='1.6' marker-end='url(#a)'/>
+<path d='M492,401.0 H506' fill='none' stroke='#1f2933' stroke-width='1.6' marker-end='url(#a)'/>
+<path d='M732,401.0 H746' fill='none' stroke='#1f2933' stroke-width='1.6' marker-end='url(#a)'/>
+<path d='M252,539.0 H266' fill='none' stroke='#1f2933' stroke-width='1.6' marker-end='url(#a)'/>
+<path d='M492,539.0 H506' fill='none' stroke='#1f2933' stroke-width='1.6' marker-end='url(#a)'/>
+<path d='M732,539.0 H746' fill='none' stroke='#1f2933' stroke-width='1.6' marker-end='url(#a)'/>
+<path d='M860.0,168 V184 H14 V263.0 H26' fill='none' stroke='#1f2933' stroke-width='1.6' marker-end='url(#a)'/>
+<path d='M860.0,306 V344 H380.0 V356' fill='none' stroke='#1f2933' stroke-width='1.6' marker-end='url(#a)'/>
+<path d='M320.0,444 V494' fill='none' stroke='#1f2933' stroke-width='1.6' marker-end='url(#a)' stroke-dasharray="5 4"/>
+<text x='328.0' y='482' text-anchor='start' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='11.5' font-weight='400' fill='#52606d' letter-spacing='0'>note asks for something</text>
+<path d='M268,401.0 H254' fill='none' stroke='#1f2933' stroke-width='1.6' marker-end='url(#a)'/>
+<text x='28' y='618' text-anchor='start' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='11.5' font-weight='400' fill='#52606d' letter-spacing='0'>Free cloud model (FreeLLMAPI) helps plan and write research; reading and all note processing stay on the laptop, and journal notes never leave it.</text>
+<rect x='24' y='61' width='162.0' height='15' fill='#fcfcfb'/>
+<text x='28' y='72' text-anchor='start' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='11' font-weight='600' fill='#8a939e' letter-spacing='1'>1 · CAPTURE AND SYNC</text>
+<rect x='24' y='199' width='405.2' height='15' fill='#fcfcfb'/>
+<text x='28' y='210' text-anchor='start' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='11' font-weight='600' fill='#8a939e' letter-spacing='1'>2 · LOCAL AI ON ONE 8 GB GPU (BOTH MODELS KEPT WARM)</text>
+<rect x='24' y='337' width='146.79999999999998' height='15' fill='#fcfcfb'/>
+<text x='28' y='348' text-anchor='start' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='11' font-weight='600' fill='#8a939e' letter-spacing='1'>3 · YOUR WORKSPACE</text>
+<rect x='24' y='475' width='291.2' height='15' fill='#fcfcfb'/>
+<text x='28' y='486' text-anchor='start' font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size='11' font-weight='600' fill='#8a939e' letter-spacing='1'>4 · RESEARCH AGENT, HUMAN-IN-THE-LOOP</text>
+</svg>

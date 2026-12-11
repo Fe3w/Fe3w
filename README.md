@@ -39,21 +39,39 @@
   <img src="assets/titles/01-light.svg" width="100%" alt="01 · GPU & CPU Performance Optimization for AI Workloads">
 </picture>
 
-<sub><code>B.Tech specialization project + conference paper · 2026</code> · <code>C++ · CUDA · WMMA Tensor Cores · OpenMP · AVX2/FMA · Nsight Compute · Nsight Systems · VTune</code></sub>
+<sub><code>B.Tech specialization project · two papers in preparation · 2026</code> · <code>C++17 · CUDA · Tensor Cores (WMMA) · cp.async · OpenMP · AVX2/FMA · cuBLAS · OpenBLAS · Nsight Compute · Nsight Systems · VTune</code></sub>
 
 **[Results, Comparisons, graphs & code](https://github.com/Fe3w/GPU-CPU-Performance-Profiling_and-Optimization)** · **[Project report](https://drive.google.com/file/d/1XhWOYI6mYyLRbKIm25UFTFQibAgZOgr0/view?usp=sharing)** · **[Conference paper](https://drive.google.com/file/d/1Iqg1ht8dw_D7Ud5cnDXnYjy3pSv4l__W/view?usp=sharing)**
 
-How far are textbook kernels from what the hardware can actually do, and *why*? Four workloads (vector add, dot product, matrix multiply and **Transformer attention**) optimized in **three stages** each on an **Intel Core i7-13650HX** and an **NVIDIA RTX 4060 Laptop GPU**, verified against double precision, and explained with **profiling** and **Roofline analysis**. The **conference paper**, *Breaking the Compute Bottleneck*, **presented and defended before a review panel**, covers how CPU, GPU and NPU architectures and the **compiler stack** shape deep-learning performance.
+> **Two research papers in preparation** with my faculty guide, Dr. Vaishali Baste, at Symbiosis Institute of Technology:
+> *Conditions for Profitable Kernel Fusion on Power-Constrained GPUs: An Equal-Clock Profiling Study* (this project), and
+> *Architectural and Compiler Evolution of CPUs and GPUs for Deep Learning: A Review with GEMM and Fused-Attention Case Studies*.
 
-- **50.1×** for a **FlashAttention-style fused attention kernel** over an unfused baseline, at 0.03% error (**online softmax**, **FP16 Tensor Cores**).
-- **114×** on **CPU GEMM** (0.73 → 83.4 GFLOP/s) with **cache blocking**, **OpenMP** and **AVX2**.
-- **24×** less **DRAM traffic** from **kernel fusion** but only 15% less runtime (**Nsight Compute**), so **register tiling** and Tensor Cores drove the speed-up. All **34 runs verified** against a double-precision reference.
+Four AI building blocks (vector add, dot product, matrix multiply and **Transformer attention**) taken from a brute-force baseline through a **five-step optimization ladder** on an **Intel Core i7-13650HX** and an **NVIDIA RTX 4060 Laptop GPU**. Every run is timed at **locked clocks**, checked against a double-precision reference, and explained with **Nsight Compute** and **Roofline analysis**. The question at every step: **which limit was holding this kernel back, and did the change remove it?**
 
-<p align="center"><a href="assets/media/gpu-speedup.png"><img src="assets/media/gpu-speedup.png" width="100%" alt="Speedup per workload, CPU and GPU, best version over the simple one" /></a><br><sub><b>The 4 workloads compared</b> · best version over the simple one, CPU and GPU</sub></p>
+- **49.4× faster attention on the GPU**, step by step: tiling **4.0×** → register tiling **2.88×** → TF32 Tensor Cores **2.7×** → FP16 Tensor Cores **1.7×**, reaching 44% of measured peak.
+- **Where fusion pays:** with FP16 Tensor Cores the fused kernel is **1.23–1.41× faster than an unfused cuBLAS pipeline** once the scores no longer fit in the 32 MiB L2 cache.
+- **137× faster CPU matrix multiply:** blocking + threads **31.4×**, compiler **auto-vectorization 3.35×**, hand-written AVX2 only **1.07×**, then OpenBLAS a further **9.0×**.
+- **Traffic is not time:** **kernel fusion** cut DRAM traffic **16.8×** on its own yet was no faster at any locked clock, because the unfused kernels were limited by shared-memory instruction throughput.
+- **A laptop power cap reverses results:** under 55 W each kernel runs at its own clock (**1755–2460 MHz**), so fusion is 15% faster at equal power but not at equal clock; a simple clock model reproduces the ratio within **0.6%**.
+- **700+ measured runs, 101 profiled kernels**, with measured (not datasheet) ceilings.
 
-<p align="center"><a href="assets/media/gpu-roofline.png"><img src="assets/media/gpu-roofline.png" width="100%" alt="Roofline of the RTX 4060 Laptop GPU with every GPU stage and how close each kernel gets to its roof" /></a><br><sub><b>Roofline</b> · every GPU stage against the RTX 4060 roofs</sub></p>
+<p align="center"><a href="assets/media/gpu-attention-steps.png"><img src="assets/media/gpu-attention-steps.png" width="85%" alt="Attention time per optimization step: 51.9 ms naive to 1.051 ms with FP16 Tensor Cores, 49.4 times end to end" /></a><br><sub><b>Attention, step by step</b> · each arrow is the speed-up of that one step; fusion alone made it slower</sub></p>
 
-<p align="center"><a href="assets/media/gpu-every-stage.png"><img src="assets/media/gpu-every-stage.png" width="100%" alt="Every optimization stage, CPU vs GPU, for vector add, dot product, GEMM and attention" /></a><br><sub><b>Every optimization step</b> · time per iteration, CPU vs GPU, for each workload</sub></p>
+<p align="center"><a href="assets/media/gpu-paper-rooflines.png"><img src="assets/media/gpu-paper-rooflines.png" width="100%" alt="Rooflines with measured ceilings: (a) CPU, (b) GPU vector add, dot product and GEMM, (c) GPU attention at N = 2048" /></a><br><sub><b>Rooflines with ceilings measured at locked clocks</b> · (a) CPU, (b) GPU W01–W03, (c) GPU attention with measured DRAM bytes. Filled: my stages; open: vendor libraries</sub></p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center"><a href="assets/media/gpu-paper-traffic-vs-time.png"><img src="assets/media/gpu-paper-traffic-vs-time.png" width="100%" alt="FP32 attention: DRAM traffic 570.4, 34.0, 22.9 MB and time 12.90, 13.80, 4.79 ms" /></a><br><sub><b>Traffic is not time</b> · fusion alone cuts traffic 16.8× and is no faster; register tiling gives 2.88×</sub></td>
+    <td width="50%" valign="top" align="center"><a href="assets/media/gpu-paper-power-cap.png"><img src="assets/media/gpu-paper-power-cap.png" width="100%" alt="SM clock of each attention kernel under the 55 W cap, and fusion-only speed-up at locked clocks and under the cap" /></a><br><sub><b>The power cap reverses the result</b> · 0.92–0.95× at locked clocks, 1.151× under the 55 W cap</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center"><a href="assets/media/gpu-paper-cpu-gemm.png"><img src="assets/media/gpu-paper-cpu-gemm.png" width="100%" alt="CPU GEMM throughput per stage from 0.334 to 414 GFLOP/s against a 496 GFLOP/s peak" /></a><br><sub><b>CPU GEMM at each stage</b> · the compiler and the library did most of the work</sub></td>
+    <td width="50%" valign="top" align="center"><a href="assets/media/gpu-paper-cycles-vs-clock.png"><img src="assets/media/gpu-paper-cycles-vs-clock.png" width="100%" alt="SM cycles per call against achieved SM clock for fusion only, S2a and S2b" /></a><br><sub><b>Why it flips</b> · S2a's cycles grow with clock because its DRAM-bound softmax does not speed up</sub></td>
+  </tr>
+</table>
+
+<p align="center"><a href="assets/media/gpu-paper-optimization-stacks.png"><img src="assets/media/gpu-paper-optimization-stacks.png" width="100%" alt="Share of the relevant ceiling at each optimization step for the dot product, FP32 GEMM and FP16 attention" /></a><br><sub><b>Optimization stacks at equal clock</b> · steps that removed the binding limit paid off; asynchronous copies in FP16 attention made it slower</sub></p>
 
 **CPU vs GPU race** · every version of each task races on one shared clock. The race ends when the slowest version (the simple CPU code) finishes once. Longer bars mean faster code, drawn to true scale. The race slows to ¼ speed halfway through so you can see the differences.
 
@@ -64,7 +82,7 @@ How far are textbook kernels from what the hardware can actually do, and *why*? 
 
 https://github.com/user-attachments/assets/d3523712-bdd1-449d-b2c5-de477e8fd905
 
-<sub>The race is a separate run from the charts above, so the figures differ slightly.</sub>
+<sub>The race is an earlier run at the laptop's default power settings, not at locked clocks, so its figures differ from the charts above.</sub>
 
 <details>
 <summary><b>Full walkthrough video (72 s)</b> · explains the comparison results: goes over each workload, each optimization step and the CPU vs GPU comparison</summary>
@@ -161,35 +179,79 @@ A matrix-multiply engine built from scratch, in the style of a **TPU matrix unit
   <img src="assets/titles/04-light.svg" width="100%" alt="04 · AI Research Agent & Voice-Activated Notes, Running on Local LLMs">
 </picture>
 
-<sub><code>Personal project · Oct to Nov 2026</code> · code private · demo coming soon · <code>Ollama · local LLMs · Whisper · Python · Kotlin (Android) · Google OAuth · Google Cloud APIs · AES-256-GCM · SQLite · Trilium</code></sub>
+<sub><code>Personal project · in daily use · code private · 2026</code> · <code>AI agents · Ollama · Whisper · local + free cloud LLMs · Python · Kotlin (Android) · Preact · SQLite · Google OAuth · Google Drive API · AES-256-GCM · SearXNG</code></sub>
 
-Speak a thought into the phone ("research idea…", "gym…", "journal…") and it becomes a structured English page on the laptop. Voice notes are processed by **local AI**, the research agent can also run on **free online models** (FreeLLMAPI), and **Google Cloud is the only backend** (**Google OAuth** and the **Google Drive API**), so there is no self-hosted server. The **Android app** records offline and uploads **end-to-end encrypted** objects to Google Drive's hidden app folder. The laptop transcribes them with **Whisper** and a **local LLM (Ollama)** on an 8 GB GPU, turns **English and Hindi** speech into a title, summary, decisions and next actions, each item **backed by a quote from the transcript**, and syncs the result back to the phone. If a note asks for something ("research the last three years of X"), the laptop drafts a plan, I **approve it on the phone**, and it writes a **cited report** using free tools.
+A private, voice-first notebook and research assistant. I speak into the phone, in English or Hindi, and about **30 seconds later** the title is on the phone and the note is in my own laptop app: an English title, summary, decisions and next actions, with every item **backed by a quote from what I said**. All note processing runs on **local AI** (Whisper and an LLM on an 8 GB laptop GPU). **Google Cloud is the only backend**: the phone and laptop never talk directly, they swap **end-to-end encrypted** objects through Google Drive's hidden app folder, so the laptop can be off when I record. If a note asks for something, it becomes a **research plan** I approve on the phone. The **multi-agent research pipeline** then runs at the level I pick, from 3 minutes to 6 hours, and **emails a cited PDF report**. A **knowledge graph** links people, projects and ideas across notes.
 
-The laptop **coordinates every stage on one 8 GB GPU**: speech-to-text and the LLM never run at the same time, a **planner, executor, reader and writer** run the **research agent** with **checkpoints and time budgets**, and agent jobs pause whenever a new voice note arrives so notes always go first.
+- **119 s → 29 s** median from "stop recording" to a titled note on the phone (**−75%**), by timing every stage, switching to Drive's change feed and keeping both models loaded in VRAM.
+- **62 of 62** AI-extracted items backed by a verbatim quote, **0 invented facts**, after benchmarking 3 local LLMs on bilingual notes and adding a **quote-grounding check**.
+- **0** notes lost and **0** duplicates when a proxy cut **35%** of connections, using **AES-256-GCM** objects and **UUIDv7 idempotency keys**.
+- **Human-in-the-loop** agent: false automatic runs cut from **5 to 0** on 36 test phrasings, by requiring the model and a **deterministic rule check** to agree.
+- **360+ automated tests** (309 laptop, 54 Android) plus headless-Chrome UI tests, and 22 written decision records.
 
-- **6 of 6** Hindi test notes translated by the chosen model (vs 1 of 6 for a larger model), with all **62** extracted items quoted from the transcript.
-- **0** notes lost and **0** duplicates when a proxy cut **35%** of connections, using **AES-256-GCM** objects authenticated by name and **UUIDv7 idempotency keys**.
-- **Human-in-the-loop** plan-and-approve: false automatic runs cut from **5 to 0** on 36 test phrasings, by requiring the model and a **deterministic rule check** to agree.
+<sub>Speed numbers were measured on the real phone with generated test notes. Accuracy numbers use generated test speech.</sub>
 
-<p align="center"><a href="assets/media/voice-notes-architecture.svg"><img src="assets/media/voice-notes-architecture.svg" width="100%" alt="Architecture: the Android app encrypts voice notes and syncs them through a Google Drive app folder. The laptop runs speech-to-text and a local LLM on one GPU, checks every item against the transcript and writes workspace pages. A research agent runs only after the plan is approved on the phone and returns a cited report." /></a><br><sub><b>Architecture</b> · phone capture, local AI on one GPU, human-approved research agent</sub></p>
+<p align="center"><a href="assets/media/voice-notes-app-graph.jpg"><img src="assets/media/voice-notes-app-graph.jpg" width="100%" alt="Knowledge graph with one entity selected, its links and the notes behind it" /></a><br><sub><b>Knowledge graph</b> · click an entity to see its links, a summary from my notes and the notes behind it</sub></p>
+
+<p align="center"><a href="assets/media/voice-notes-app-home.jpg"><img src="assets/media/voice-notes-app-home.jpg" width="100%" alt="Laptop app home: system status, running research job, new results and latest notes" /></a><br><sub><b>Home</b> · live status of laptop, phone, email and sign-in, the running job, new reports and latest notes</sub></p>
 
 <table>
   <tr>
-    <td width="33%" valign="top"><a href="assets/media/voice-notes-home-jobs.jpg"><img src="assets/media/voice-notes-home-jobs.jpg" width="100%" alt="Home screen with the record button and agent jobs queued and running on the laptop" /></a><br><sub><b>Home</b> · tap to record, agent jobs queued and running</sub></td>
-    <td width="33%" valign="top"><a href="assets/media/voice-notes-all-notes.jpg"><img src="assets/media/voice-notes-all-notes.jpg" width="100%" alt="All notes, filtered by spoken category, with AI summaries" /></a><br><sub><b>All notes</b> · sorted by spoken category, AI summaries</sub></td>
-    <td width="33%" valign="top"><a href="assets/media/voice-notes-plan-approved.jpg"><img src="assets/media/voice-notes-plan-approved.jpg" width="100%" alt="A request in plan mode, approved on the phone before it runs" /></a><br><sub><b>Plan mode</b> · the job waits until I approve it</sub></td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top"><a href="assets/media/voice-notes-auto-mode.jpg"><img src="assets/media/voice-notes-auto-mode.jpg" width="100%" alt="The same request in auto mode, with a switch back to plan mode" /></a><br><sub><b>Auto mode</b> · runs at once, can switch back to plan</sub></td>
-    <td width="33%" valign="top"><a href="assets/media/voice-notes-research-report.jpg"><img src="assets/media/voice-notes-research-report.jpg" width="100%" alt="Research report on multi-agent orchestration with linked papers" /></a><br><sub><b>Research report</b> · summary with linked papers</sub></td>
-    <td width="33%" valign="top"><a href="assets/media/voice-notes-price-report.jpg"><img src="assets/media/voice-notes-price-report.jpg" width="100%" alt="Price report for zoos near Pune and Mumbai with numbered source citations" /></a><br><sub><b>Price report</b> · every figure cites its source</sub></td>
+    <td width="50%" valign="top" align="center"><a href="assets/media/voice-notes-app-note.jpg"><img src="assets/media/voice-notes-app-note.jpg" width="100%" alt="A note with AI summary, my own words and a running research job" /></a><br><sub><b>Note</b> · AI summary kept apart from my own words</sub></td>
+    <td width="50%" valign="top" align="center"><a href="assets/media/voice-notes-app-jobs.jpg"><img src="assets/media/voice-notes-app-jobs.jpg" width="100%" alt="Jobs page with running and finished research jobs" /></a><br><sub><b>Jobs</b> · progress, sources found and read, and why each job finished</sub></td>
   </tr>
 </table>
 
+<p align="center"><a href="assets/media/voice-notes-architecture-dec.svg"><img src="assets/media/voice-notes-architecture-dec.svg" width="100%" alt="Architecture: capture and encrypted sync, local AI on one GPU, laptop web app with knowledge graph, human-approved research agent" /></a><br><sub><b>System architecture</b> · capture and sync, local AI on one GPU, my own workspace, and a research agent that only runs on approval</sub></p>
+
+<p align="center"><a href="assets/media/voice-notes-research-agent.svg"><img src="assets/media/voice-notes-research-agent.svg" width="100%" alt="Research agent: five levels, a plan card, rounds of search, read, draft and gap check, and a cited report" /></a><br><sub><b>How the research agent works</b> · the plan is a research brief with a checklist; each round searches, reads, drafts and checks for gaps</sub></p>
+
 <table>
   <tr>
-    <td width="50%" valign="top" align="center"><video src="https://github.com/user-attachments/assets/72032124-4091-4995-8508-e5d6ac47b5d4" width="100%" controls muted></video><br><sub><b>Research report demo</b> · opening a report, then key findings, sources, gaps and how it was made</sub></td>
-    <td width="50%" valign="top" align="center"><video src="https://github.com/user-attachments/assets/a2213cbc-5e5a-4c14-8f60-8c89e8024d45" width="100%" controls muted></video><br><sub><b>App tour</b> · notes filtered by spoken category, then Google sign-in, laptop pairing and sync</sub></td>
+<td width="62%" valign="top">
+
+| What | Before | After | Change |
+|---|---|---|---|
+| Voice → title on the phone (median, 10 notes) | 119.2 s | **29.2 s** | **−75%** |
+| Whisper on a 20 s clip (model kept loaded) | 3.11 s | **0.61 s** | **−80%** |
+| LLM on a small request (model kept loaded) | 4.68 s | **0.20 s** | **−96%** |
+| Project-name word error rate (hotwords) | 0.208 | **0.146** | **−30%** |
+
+<sub>Both models stay loaded together (6.2 of 8.2 GB VRAM).</sub>
+
+</td>
+    <td width="38%" valign="top" align="center"><a href="assets/media/voice-notes-rounds.jpg"><img src="assets/media/voice-notes-rounds.jpg" width="100%" alt="Phone progress of one Deep research job from round 3 to round 10, report ready at 22 minutes" /></a><br><sub><b>A research run, round by round</b> · round 3 (27 sources read) to round 10 (83 read), report ready at 22 min</sub></td>
+  </tr>
+</table>
+
+<p align="center"><a href="assets/media/voice-notes-app-plan.png"><img src="assets/media/voice-notes-app-plan.png" width="80%" alt="Plan waiting for approval: level, start or hold, editable search steps and the questions the report will answer" /></a><br><sub><b>Plan before it runs</b> · search steps can be unticked, reordered or re-planned; the report lists the questions it will answer</sub></p>
+
+<p align="center"><a href="assets/media/voice-notes-rep-answer.png"><img src="assets/media/voice-notes-rep-answer.png" width="100%" alt="Report: goal, bottom line and answer with source citations" /></a><br><sub><b>Report: bottom line and answer</b> · every claim carries a source tag like [S3]</sub></p>
+
+<p align="center"><a href="assets/media/voice-notes-rep-table.png"><img src="assets/media/voice-notes-rep-table.png" width="100%" alt="Comparison table of India, the US and China, every cell cited" /></a><br><sub><b>Comparison table</b> · every cell cited; missing facts say "not found" instead of guessing</sub></p>
+
+<details>
+<summary><b>More of the report</b> · checklist, sources (1,248 found, 81 read) and stated gaps</summary>
+<br>
+
+<p align="center"><a href="assets/media/voice-notes-rep-checklist.png"><img src="assets/media/voice-notes-rep-checklist.png" width="100%" alt="Checklist with status and sources for each item" /></a><br><sub><b>Checklist</b> · each item marked answered or partly, with the sources behind it</sub></p>
+
+<p align="center"><a href="assets/media/voice-notes-rep-sources.png"><img src="assets/media/voice-notes-rep-sources.png" width="100%" alt="End of the sources table, reaching source S1115" /></a><br><sub><b>Sources</b> · numbers run past S1,100, each with type, site and how it was read</sub></p>
+
+<p align="center"><a href="assets/media/voice-notes-rep-gaps.png"><img src="assets/media/voice-notes-rep-gaps.png" width="100%" alt="Gaps and low-confidence items, then the run summary" /></a><br><sub><b>Gaps, stated honestly</b> · what was not found, steps that ran out of time, and the run summary</sub></p>
+
+</details>
+
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center"><img src="assets/media/voice-notes-ph-a-note.jpg" width="100%" alt="Phone: note with AI-suggested category and summary" /><br><sub><b>Note</b> · AI suggests a category</sub></td>
+    <td width="33%" valign="top" align="center"><img src="assets/media/voice-notes-ph-b-plan.jpg" width="100%" alt="Phone: plan ready, waiting for approval" /><br><sub><b>Plan ready</b> · waits for approval</sub></td>
+    <td width="33%" valign="top" align="center"><img src="assets/media/voice-notes-ph-c-running.jpg" width="100%" alt="Phone: research running with checklist" /><br><sub><b>Running</b> · rounds and checklist update live</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top" align="center"><img src="assets/media/voice-notes-ph-d-report.jpg" width="100%" alt="Phone: report ready with summary" /><br><sub><b>Report ready</b> · summary and checklist</sub></td>
+    <td width="33%" valign="top" align="center"><img src="assets/media/voice-notes-ph-e-email.jpg" width="100%" alt="Gmail notification with the PDF report attached" /><br><sub><b>Emailed</b> · the finished report arrives as a PDF</sub></td>
+    <td width="33%"></td>
   </tr>
 </table>
 
