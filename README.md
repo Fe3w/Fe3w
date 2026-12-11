@@ -18,7 +18,7 @@
 
 ## Work & Experience
 
-### 01 · [GPU & CPU Performance Optimization for AI Workloads, Conference paper & Project](#performance)<br><sub>CUDA · Tensor Cores · NVIDIA Nsight · Intel VTune · OpenMP · AVX2</sub>
+### 01 · [GPU & CPU Performance Optimization for AI Workloads, Two Papers & Project](#performance)<br><sub>CUDA · Tensor Cores · NVIDIA Nsight · Intel VTune · OpenMP · AVX2</sub>
 ### 02 · [Vision-Language-Action (VLA) Pipeline & Vision-Language Model Fine-Tuning for Robotics](#autonomy)<br><sub>vision-language models · LoRA fine-tuning · model distillation · inference optimization · NVIDIA Isaac Sim</sub>
 ### 03 · [Systolic-Array GEMM Hardware Accelerator](#accelerator)<br><sub>SystemVerilog · simulation · FPGA · ASIC</sub>
 ### 04 · [AI Research Agent & Voice-Activated Notes, Running on Local LLMs](#voice-notes)<br><sub>Ollama · local LLMs · AI agent orchestration · human-in-the-loop · Google OAuth · cloud API integration · end-to-end encryption</sub>
@@ -41,7 +41,7 @@
 
 <sub><code>B.Tech specialization project · two papers in preparation · 2026</code> · <code>C++17 · CUDA · Tensor Cores (WMMA) · cp.async · OpenMP · AVX2/FMA · cuBLAS · OpenBLAS · Nsight Compute · Nsight Systems · VTune</code></sub>
 
-**[Results, Comparisons, graphs & code](https://github.com/Fe3w/GPU-CPU-Performance-Profiling_and-Optimization)** · **[Project report](https://drive.google.com/file/d/1XhWOYI6mYyLRbKIm25UFTFQibAgZOgr0/view?usp=sharing)** · **[Conference paper](https://drive.google.com/file/d/1Iqg1ht8dw_D7Ud5cnDXnYjy3pSv4l__W/view?usp=sharing)**
+**[Results, Comparisons, graphs & code](https://github.com/Fe3w/GPU-CPU-Performance-Profiling_and-Optimization)** · **[Project paper (draft)](https://drive.google.com/file/d/1XhWOYI6mYyLRbKIm25UFTFQibAgZOgr0/view?usp=sharing)** · **[Review paper (draft)](https://drive.google.com/file/d/1Iqg1ht8dw_D7Ud5cnDXnYjy3pSv4l__W/view?usp=sharing)**
 
 > **Two research papers in preparation** with my faculty guide, Dr. Vaishali Baste, at Symbiosis Institute of Technology:
 > *Conditions for Profitable Kernel Fusion on Power-Constrained GPUs: An Equal-Clock Profiling Study* (this project), and
@@ -379,7 +379,7 @@ B.Tech, Robotics & Automation Engineering (Honors: **Embedded Systems**) · CGPA
 
 - **Core coursework:** Data Structures and Algorithms, Operating Systems, Machine Learning, Deep Learning, Reinforcement Learning, Computer Vision, Probabilistic Robotics, Control Systems, Robotics Operating System, Microcontrollers and Embedded C, Database Management, Data Visualization and Reporting
 - **Embedded Systems specialization:** ARM Cortex-M4/M7 architecture (NVIC, MPU, AHB/APB buses), STM32 with an RTOS, CAN
-- **Specialization project and conference paper:** CPU and GPU kernel optimization and Roofline profiling, presented and defended before a review panel ([Report](https://drive.google.com/file/d/1XhWOYI6mYyLRbKIm25UFTFQibAgZOgr0/view?usp=sharing) · [Paper](https://drive.google.com/file/d/1Iqg1ht8dw_D7Ud5cnDXnYjy3pSv4l__W/view?usp=sharing))
+- **Specialization project and papers:** CPU and GPU kernel optimization and Roofline profiling, presented and defended before a review panel; two papers in preparation with my faculty guide ([Project paper draft](https://drive.google.com/file/d/1XhWOYI6mYyLRbKIm25UFTFQibAgZOgr0/view?usp=sharing) · [Review paper draft](https://drive.google.com/file/d/1Iqg1ht8dw_D7Ud5cnDXnYjy3pSv4l__W/view?usp=sharing))
 - **B.Tech project:** Vision-Language-Action (VLA) pipeline for robotic pick-and-place on a Dobot Magician ([GitHub & Video](https://github.com/Fe3w/dobot-vlm-vla-pick-place))
 - **Areas of focus:** GPU and CPU performance, compilers, hardware accelerators, AI integration, robotics and physical AI
 
