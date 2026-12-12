@@ -7,14 +7,14 @@
 
 <img src="assets/hero.gif" width="100%" alt="Abhishek Singh. GPU and CPU performance, compilers, AI integration, physical AI." />
 
-<h4 align="center">Open to internships &amp; graduate roles · AI integration / forward-deployed engineering (FDE) · GPU &amp; CPU performance · compilers</h4>
+<h4 align="center">Open to roles in Software Development Engineer [SDE] · Applied AI · System design</h4>
 
 <h1 align="center">
   <a href="https://abhishek--singh.pages.dev">Portfolio site ↗</a>
   &nbsp;·&nbsp;
-  <a href="https://cal.com/abhishek-singh-w06otz/15-min-intro-call">Book an internship / interview call ↗</a>
+  <a href="https://cal.com/abhishek-singh-w06otz/15-min-intro-call">Book a call ↗</a>
 </h1>
-<p align="center"><b>abhishek--singh.pages.dev</b> · projects, demos and results &nbsp;|&nbsp; <b>15 or 30 min Google Meet</b> for internship, interview or project talks</p>
+<p align="center"><b>abhishek--singh.pages.dev</b> · projects, demos and results &nbsp;|&nbsp; <b>15 or 30 min Google Meet</b> for roles, interviews or project talks</p>
 
 ## Work & Experience
 
@@ -367,10 +367,9 @@ https://github.com/user-attachments/assets/fcea9351-c6b0-4003-a7d3-23be096ce114
 
 **Robotics & Automation** engineering student (Honors in **Embedded Systems**, class of 2027) from Symbiosis Institute of Technology, Pune. I work on two things: making AI run fast, through **GPU kernels, compilers and CPU/GPU architecture**, and putting AI to work, by **integrating LLMs and AI agents into real products** as a forward-deployed engineer. A robotics background adds **physical AI** to the mix.
 
-### Open to internships and graduate roles in
+### Open to roles in
 
-1. **GPU & CPU performance, architecture and compilers:** GPU and CPU optimization, LLVM, hardware accelerators
-2. **AI integration and forward-deployed engineering (FDE):** bringing LLMs and AI agents into real products, model optimization and distillation, local and cloud AI
+**Software Development Engineer [SDE]** · **Applied AI** · **System design**
 
 ### Education
 
@@ -433,7 +432,7 @@ B.Tech, Robotics & Automation Engineering (Honors: **Embedded Systems**) · CGPA
 
 **Email:** abhishekp135531@gmail.com
 
-<h1 align="center"><a href="https://abhishek--singh.pages.dev">Portfolio site ↗</a> &nbsp;·&nbsp; <a href="https://cal.com/abhishek-singh-w06otz/15-min-intro-call">Book an internship / interview call ↗</a></h1>
+<h1 align="center"><a href="https://abhishek--singh.pages.dev">Portfolio site ↗</a> &nbsp;·&nbsp; <a href="https://cal.com/abhishek-singh-w06otz/15-min-intro-call">Book a call ↗</a></h1>
 
 [Email](mailto:abhishekp135531@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abhishek-singh-a2003b287/) · [GitHub](https://github.com/Fe3w) · [LeetCode](https://leetcode.com/u/Abhishek_P_S_/) · [X](https://x.com/Fe3ws_)
 
