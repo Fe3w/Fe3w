@@ -1,13 +1,15 @@
 <!--
-  Style: black, white and greys; square frames; Inter + DejaVu Sans Mono.
-  Graphics: python tools/make_mono.py (banner, stack), python tools/make_titles.py (section title bars)
+  Style: white, greys and cobalt blue; IBM Plex Sans, matching abhishek--singh.pages.dev.
+  Banner: tools/banner.html rendered to assets/banner-light.png and assets/banner-dark.png (add ?theme=dark).
+  Section title bars: python tools/make_titles.py
   Videos: a bare https://github.com/user-attachments/assets/<id> URL on its own
   line (blank line above and below) renders as GitHub's video player.
 -->
 
-<img src="assets/hero.gif" width="100%" alt="Abhishek Singh. Software engineer building applied-AI systems, from system design to GPU kernels and compilers." />
-
-<h3 align="center">Software engineer building applied-AI systems, from system design to the GPU kernels and compilers that make them fast.</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img src="assets/banner-light.png" width="100%" alt="Abhishek Singh. Software engineering, applied AI and system design: applied-AI systems, from system design to the GPU kernels and compilers that make them fast.">
+</picture>
 
 <h4 align="center">Open to roles in Software Development Engineer [SDE] · Applied AI · System design</h4>
 
@@ -20,11 +22,11 @@
 
 ## Work & Experience
 
-### 01 · [GPU & CPU Performance Optimization for AI Workloads, Two Papers & Project](#performance)<br><sub>CUDA · Tensor Cores · NVIDIA Nsight · Intel VTune · OpenMP · AVX2</sub>
-### 02 · [Vision-Language-Action (VLA) Pipeline & Vision-Language Model Fine-Tuning for Robotics](#autonomy)<br><sub>vision-language models · LoRA fine-tuning · model distillation · inference optimization · NVIDIA Isaac Sim</sub>
+### 01 · [AI Research Agent & Voice-Activated Notes, Running on Local LLMs](#voice-notes)<br><sub>Ollama · local LLMs · AI agent orchestration · human-in-the-loop · Google OAuth · cloud API integration · end-to-end encryption</sub>
+### 02 · [GPU & CPU Performance Optimization for AI Workloads, Two Papers & Project](#performance)<br><sub>CUDA · Tensor Cores · NVIDIA Nsight · Intel VTune · OpenMP · AVX2</sub>
 ### 03 · [Systolic-Array GEMM Hardware Accelerator](#accelerator)<br><sub>SystemVerilog · simulation · FPGA · ASIC</sub>
-### 04 · [AI Research Agent & Voice-Activated Notes, Running on Local LLMs](#voice-notes)<br><sub>Ollama · local LLMs · AI agent orchestration · human-in-the-loop · Google OAuth · cloud API integration · end-to-end encryption</sub>
-### 05 · [LLVM 20 Loop Vectorization Analyzer](#compilers)<br><sub>C++ · LLVM 20 · compilers · GCC</sub>
+### 04 · [LLVM 20 Loop Vectorization Analyzer](#compilers)<br><sub>C++ · LLVM 20 · compilers · GCC</sub>
+### 05 · [Vision-Language-Action (VLA) Pipeline & Vision-Language Model Fine-Tuning for Robotics](#autonomy)<br><sub>vision-language models · LoRA fine-tuning · model distillation · inference optimization · NVIDIA Isaac Sim</sub>
 ### 06 · [Design Lead & Team Co-Head · DD Robocon 2026 National Finals](#leadership)<br><sub>national-level robotics competition · team coordination · dispute resolution · recruitment and mentoring · CAD design and integration</sub>
 ### 07 · [Robotics Builds: Computer Vision, ROS 2 & CAD](#builds)<br><sub>OpenCV · ROS 2 · Gazebo · CAD design (SolidWorks) · ESP32 · MQTT</sub>
 
@@ -34,151 +36,11 @@
 
 ---
 
-<a id="performance"></a>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/titles/01-dark.svg">
-  <img src="assets/titles/01-light.svg" width="100%" alt="01 · GPU & CPU Performance Optimization for AI Workloads">
-</picture>
-
-<sub><code>B.Tech specialization project · two papers in preparation · 2026</code> · <code>C++17 · CUDA · Tensor Cores (WMMA) · cp.async · OpenMP · AVX2/FMA · cuBLAS · OpenBLAS · Nsight Compute · Nsight Systems · VTune</code></sub>
-
-**[Results, Comparisons, graphs & code](https://github.com/Fe3w/GPU-CPU-Performance-Profiling_and-Optimization)** · **[Project paper (draft)](https://drive.google.com/file/d/1XhWOYI6mYyLRbKIm25UFTFQibAgZOgr0/view?usp=sharing)** · **[Review paper (draft)](https://drive.google.com/file/d/1Iqg1ht8dw_D7Ud5cnDXnYjy3pSv4l__W/view?usp=sharing)**
-
-> **Two research papers in preparation** with my faculty guide, Dr. Vaishali Baste, at Symbiosis Institute of Technology:
-> *Conditions for Profitable Kernel Fusion on Power-Constrained GPUs: An Equal-Clock Profiling Study* (this project), and
-> *Architectural and Compiler Evolution of CPUs and GPUs for Deep Learning: A Review with GEMM and Fused-Attention Case Studies*.
-
-Four AI building blocks (vector add, dot product, matrix multiply and **Transformer attention**) taken from a brute-force baseline through a **five-step optimization ladder** on an **Intel Core i7-13650HX** and an **NVIDIA RTX 4060 Laptop GPU**. Every run is timed at **locked clocks**, checked against a double-precision reference, and explained with **Nsight Compute** and **Roofline analysis**. The question at every step: **which limit was holding this kernel back, and did the change remove it?**
-
-- **49.4× faster attention on the GPU**, step by step: tiling **4.0×** → register tiling **2.88×** → TF32 Tensor Cores **2.7×** → FP16 Tensor Cores **1.7×**, reaching 44% of measured peak.
-- **Where fusion pays:** with FP16 Tensor Cores the fused kernel is **1.23–1.41× faster than an unfused cuBLAS pipeline** once the scores no longer fit in the 32 MiB L2 cache.
-- **137× faster CPU matrix multiply:** blocking + threads **31.4×**, compiler **auto-vectorization 3.35×**, hand-written AVX2 only **1.07×**, then OpenBLAS a further **9.0×**.
-- **Traffic is not time:** **kernel fusion** cut DRAM traffic **16.8×** on its own yet was no faster at any locked clock, because the unfused kernels were limited by shared-memory instruction throughput.
-- **A laptop power cap reverses results:** under 55 W each kernel runs at its own clock (**1755–2460 MHz**), so fusion is 15% faster at equal power but not at equal clock; a simple clock model reproduces the ratio within **0.6%**.
-- **700+ measured runs, 101 profiled kernels**, with measured (not datasheet) ceilings.
-
-<p align="center"><a href="assets/media/gpu-attention-steps.png"><img src="assets/media/gpu-attention-steps.png" width="85%" alt="Attention time per optimization step: 51.9 ms naive to 1.051 ms with FP16 Tensor Cores, 49.4 times end to end" /></a><br><sub><b>Attention, step by step</b> · each arrow is the speed-up of that one step; fusion alone made it slower</sub></p>
-
-<p align="center"><a href="assets/media/gpu-paper-rooflines.png"><img src="assets/media/gpu-paper-rooflines.png" width="100%" alt="Rooflines with measured ceilings: (a) CPU, (b) GPU vector add, dot product and GEMM, (c) GPU attention at N = 2048" /></a><br><sub><b>Rooflines with ceilings measured at locked clocks</b> · (a) CPU, (b) GPU W01–W03, (c) GPU attention with measured DRAM bytes. Filled: my stages; open: vendor libraries</sub></p>
-
-<table>
-  <tr>
-    <td width="50%" valign="top" align="center"><a href="assets/media/gpu-paper-traffic-vs-time.png"><img src="assets/media/gpu-paper-traffic-vs-time.png" width="100%" alt="FP32 attention: DRAM traffic 570.4, 34.0, 22.9 MB and time 12.90, 13.80, 4.79 ms" /></a><br><sub><b>Traffic is not time</b> · fusion alone cuts traffic 16.8× and is no faster; register tiling gives 2.88×</sub></td>
-    <td width="50%" valign="top" align="center"><a href="assets/media/gpu-paper-power-cap.png"><img src="assets/media/gpu-paper-power-cap.png" width="100%" alt="SM clock of each attention kernel under the 55 W cap, and fusion-only speed-up at locked clocks and under the cap" /></a><br><sub><b>The power cap reverses the result</b> · 0.92–0.95× at locked clocks, 1.151× under the 55 W cap</sub></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center"><a href="assets/media/gpu-paper-cpu-gemm.png"><img src="assets/media/gpu-paper-cpu-gemm.png" width="100%" alt="CPU GEMM throughput per stage from 0.334 to 414 GFLOP/s against a 496 GFLOP/s peak" /></a><br><sub><b>CPU GEMM at each stage</b> · the compiler and the library did most of the work</sub></td>
-    <td width="50%" valign="top" align="center"><a href="assets/media/gpu-paper-cycles-vs-clock.png"><img src="assets/media/gpu-paper-cycles-vs-clock.png" width="100%" alt="SM cycles per call against achieved SM clock for fusion only, S2a and S2b" /></a><br><sub><b>Why it flips</b> · S2a's cycles grow with clock because its DRAM-bound softmax does not speed up</sub></td>
-  </tr>
-</table>
-
-<p align="center"><a href="assets/media/gpu-paper-optimization-stacks.png"><img src="assets/media/gpu-paper-optimization-stacks.png" width="100%" alt="Share of the relevant ceiling at each optimization step for the dot product, FP32 GEMM and FP16 attention" /></a><br><sub><b>Optimization stacks at equal clock</b> · steps that removed the binding limit paid off; asynchronous copies in FP16 attention made it slower</sub></p>
-
-**CPU vs GPU race** · every version of each task races on one shared clock. The race ends when the slowest version (the simple CPU code) finishes once. Longer bars mean faster code, drawn to true scale. The race slows to ¼ speed halfway through so you can see the differences.
-
-- **Vector add:** the GPU is about **45×** faster than the simple CPU code. Better GPU code doesn't help, because memory speed is the limit.
-- **Dot product:** smarter GPU code makes it **34.5×** faster, and about **50×** faster than the simple CPU code.
-- **Matrix multiply:** optimising the CPU code makes it **114×** faster. The GPU's Tensor Cores go further: about **6,200×** faster than the simple CPU code and **55×** faster than the best CPU code.
-- **Attention:** fusing the steps into one kernel, then using FP16 Tensor Cores, makes the GPU **50×** faster than its own simple version, and about **1,850×** faster than the simple CPU code.
-
-https://github.com/user-attachments/assets/d3523712-bdd1-449d-b2c5-de477e8fd905
-
-<sub>The race is an earlier run at the laptop's default power settings, not at locked clocks, so its figures differ from the charts above.</sub>
-
-<details>
-<summary><b>Full walkthrough video (72 s)</b> · explains the comparison results: goes over each workload, each optimization step and the CPU vs GPU comparison</summary>
-<br>
-
-https://github.com/user-attachments/assets/09a2eef4-9177-4cbb-a606-08fad9ee938b
-
-</details>
-
----
-
-<a id="autonomy"></a>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/titles/02-dark.svg">
-  <img src="assets/titles/02-light.svg" width="100%" alt="02 · Vision-Language-Action Pipeline & Vision-Language Model Fine-Tuning for Robotics">
-</picture>
-
-<sub><code>B.Tech project · 2026</code> · complete · <code>Python · NVIDIA Isaac Sim · PhysX · vision-language models (VLMs) · LoRA · OpenCV · ArUco · Dobot Magician</code></sub>
-
-**[Results, Comparisons, graphs & code](https://github.com/Fe3w/dobot-vlm-vla-pick-place)**
-
-- **40 s → under 8 s** decision time, with **no paid-API dependence**, by **distilling** larger models into **local vision-language models** with **LoRA fine-tuning**.
-- **Consensus** across up to **4** model providers before the arm acts. **Python serial driver** for the Dobot and **ArUco-marker localization**.
-
-<p align="center"><b>Simulation: language-conditioned pick-and-place in NVIDIA Isaac Sim</b><br><sub>Task: <i>"pick up the green cube and place it next to the cylinder"</i>. The vision-language model picks the target and reference objects, the planner routes around the other objects, and the arm places the cube and returns home.</sub></p>
-
-<p align="center"><video src="https://github.com/user-attachments/assets/72f1b7c5-dcc6-4cdb-b394-a746c9420f2f" width="760" controls muted></video></p>
-
-Type a task in **plain English**, such as *"pick up the green cube and place it next to the cylinder"*, and a Dobot Magician carries it out. There is **no training data** and there are **no hand-taught waypoints**. A vision-language model reads the task against an overhead camera image, but it only picks from **numbered tags** on the objects: what to pick, what to place it next to, and what to avoid. It never guesses coordinates. **Camera rays** cast into the scene turn those choices into **3D targets**. **Inverse kinematics** and an **obstacle-aware route planner** then produce a **collision-free path**, and an **automatic check** confirms the object ended up where the task asked. Every task runs in **NVIDIA Isaac Sim** first. On the real arm, an ordinary **phone camera**, calibrated with ArUco markers, **mirrors the table into the simulation**, and the Dobot only replays a path that passed in simulation.
-
-<p align="center"><a href="assets/media/vla-architecture.svg"><img src="assets/media/vla-architecture.svg" width="100%" alt="Vision-Language-Action pipeline: a local vision-language model picks target, reference and relation from tagged objects, 4 providers must agree, camera rays give 3D targets, motion planning and an Isaac Sim check run first, then the real Dobot replays the checked path after a re-scan" /></a><br><sub><b>Vision-Language-Action (VLA) architecture</b> · decide with a vision-language model, check in simulation, then run on the real arm</sub></p>
-
-**On the real Dobot Magician** · phone camera, ArUco markers that map pixels to the robot frame, and live object detection with pick coordinates in mm, checked against the arm's reach envelope
-
-<table>
-  <tr>
-    <td width="50%" align="center"><img src="assets/media/dobot-lab-setup.jpg" width="100%" alt="Dobot Magician on the lab bench with ArUco markers and test objects" /><br><sub><b>Bench setup</b> · Dobot Magician, ArUco markers, test objects</sub></td>
-    <td width="50%" align="center"><img src="assets/media/dobot-aruco-calibration.jpg" width="100%" alt="Numbered ArUco calibration markers detected in the camera image" /><br><sub><b>Calibration</b> · numbered ArUco markers link camera pixels to robot coordinates</sub></td>
-  </tr>
-</table>
-
-<p align="center"><img src="assets/media/dobot-detection-1.jpg" width="100%" alt="Height map and live camera view with detected objects and their robot-frame coordinates" /><br><sub><b>Live detection</b> · height map (left) and camera view (right): each object is labelled with its x / y in mm and checked against the dashed reach rings</sub></p>
-
-<details>
-<summary><b>Second detection frame</b> · the same detection after the objects are rearranged</summary>
-<br>
-<img src="assets/media/dobot-detection-2.jpg" width="100%" alt="The same detection after the objects are rearranged" />
-</details>
-
----
-
-<a id="accelerator"></a>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/titles/03-dark.svg">
-  <img src="assets/titles/03-light.svg" width="100%" alt="03 · Systolic-Array GEMM Hardware Accelerator">
-</picture>
-
-<sub><code>Personal project · Nov 2026</code> · complete · <code>SystemVerilog · Python · cocotb · Verilator · Yosys · nextpnr · OpenROAD (SKY130)</code></sub>
-
-**[Results, Comparisons, graphs & code](https://github.com/Fe3w/systolic-array-gemm-accelerator)**
-
-A matrix-multiply engine built from scratch, in the style of a **TPU matrix unit**: a **weight-stationary 8×8 array** of multiply-add units in **SystemVerilog** with **DMA**, **ping-pong buffers**, an int32 accumulator and a command controller, plus a **Python tiling compiler** that splits any **GEMM** into hardware commands and a **cycle-accurate performance model** that predicts the cycle count before the hardware runs.
-
-<p align="center">
-  <img src="assets/media/sysarray-tile.gif" width="560" alt="The systolic array computing one tile, cycle by cycle, from the RTL simulation" /><br>
-  <sub><b>The array at work</b> · one frame per clock cycle (4×4 version, straight from RTL simulation): weights load from the top, inputs flow in from the left, sums flow down</sub>
-</p>
-
-| Result | Value |
-|---|---|
-| Random GEMMs from the tiling compiler matching NumPy | **1,000 / 1,000** (cocotb + Verilator, tests written before each block's RTL) |
-| PE utilization on a 256×256×256 GEMM, with double buffering | **0.44 → 0.78** · **1.77× fewer cycles** |
-| Performance model vs measured hardware cycles | **16 / 16** exact |
-| FPGA flow · Lattice ECP5 (Yosys + nextpnr) | core clock **60.55 → 98.93 MHz** |
-| ASIC flow · SkyWater SKY130 (OpenROAD) | **1.05 mm² core**, placed and routed, timing met at 66.7 MHz |
-
-<p align="center"><a href="assets/media/sysarray-architecture.png"><img src="assets/media/sysarray-architecture.png" width="100%" alt="SysArray architecture: Python compiler sends commands to the controller, DMA moves data between memory, the weight buffer and the ping-pong input buffer, the 8x8 PE array feeds an int32 accumulator" /></a><br><sub><b>Architecture</b> · compiler → controller → DMA → buffers → 8×8 PE array → accumulator</sub></p>
-
-<table>
-  <tr>
-    <td width="50%" valign="top"><a href="assets/media/sysarray-utilization.png"><img src="assets/media/sysarray-utilization.png" width="100%" alt="PE utilization per layer, first version vs double buffering, with the performance model's prediction" /></a><br><sub><b>Utilization</b> · first version vs double buffering, per layer, with the model's prediction</sub></td>
-    <td width="50%" valign="top"><a href="assets/media/sysarray-roofline.png"><img src="assets/media/sysarray-roofline.png" width="100%" alt="Roofline of the 8x8 array: useful MACs per cycle against arithmetic intensity" /></a><br><sub><b>Roofline</b> · useful MACs per cycle against arithmetic intensity</sub></td>
-  </tr>
-</table>
-
----
-
 <a id="voice-notes"></a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/titles/04-dark.svg">
-  <img src="assets/titles/04-light.svg" width="100%" alt="04 · AI Research Agent & Voice-Activated Notes, Running on Local LLMs">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titles/01-dark.svg">
+  <img src="assets/titles/01-light.svg" width="100%" alt="01 · AI Research Agent & Voice-Activated Notes, Running on Local LLMs">
 </picture>
 
 <sub><code>Personal project · in daily use · code private · 2026</code> · <code>AI agents · Ollama · Whisper · local + free cloud LLMs · Python · Kotlin (Android) · Preact · SQLite · Google OAuth · Google Drive API · AES-256-GCM · SearXNG</code></sub>
@@ -261,11 +123,110 @@ A private, voice-first notebook and research assistant. I speak into the phone, 
 
 ---
 
+<a id="performance"></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titles/02-dark.svg">
+  <img src="assets/titles/02-light.svg" width="100%" alt="02 · GPU & CPU Performance Optimization for AI Workloads">
+</picture>
+
+<sub><code>B.Tech specialization project · two papers in preparation · 2026</code> · <code>C++17 · CUDA · Tensor Cores (WMMA) · cp.async · OpenMP · AVX2/FMA · cuBLAS · OpenBLAS · Nsight Compute · Nsight Systems · VTune</code></sub>
+
+**[Results, Comparisons, graphs & code](https://github.com/Fe3w/GPU-CPU-Performance-Profiling_and-Optimization)** · **[Project paper (draft)](https://drive.google.com/file/d/1XhWOYI6mYyLRbKIm25UFTFQibAgZOgr0/view?usp=sharing)** · **[Review paper (draft)](https://drive.google.com/file/d/1Iqg1ht8dw_D7Ud5cnDXnYjy3pSv4l__W/view?usp=sharing)**
+
+> **Two research papers in preparation** with my faculty guide, Dr. Vaishali Baste, at Symbiosis Institute of Technology:
+> *Conditions for Profitable Kernel Fusion on Power-Constrained GPUs: An Equal-Clock Profiling Study* (this project), and
+> *Architectural and Compiler Evolution of CPUs and GPUs for Deep Learning: A Review with GEMM and Fused-Attention Case Studies*.
+
+Four AI building blocks (vector add, dot product, matrix multiply and **Transformer attention**) taken from a brute-force baseline through a **five-step optimization ladder** on an **Intel Core i7-13650HX** and an **NVIDIA RTX 4060 Laptop GPU**. Every run is timed at **locked clocks**, checked against a double-precision reference, and explained with **Nsight Compute** and **Roofline analysis**. The question at every step: **which limit was holding this kernel back, and did the change remove it?**
+
+- **49.4× faster attention on the GPU**, step by step: tiling **4.0×** → register tiling **2.88×** → TF32 Tensor Cores **2.7×** → FP16 Tensor Cores **1.7×**, reaching 44% of measured peak.
+- **Where fusion pays:** with FP16 Tensor Cores the fused kernel is **1.23–1.41× faster than an unfused cuBLAS pipeline** once the scores no longer fit in the 32 MiB L2 cache.
+- **137× faster CPU matrix multiply:** blocking + threads **31.4×**, compiler **auto-vectorization 3.35×**, hand-written AVX2 only **1.07×**, then OpenBLAS a further **9.0×**.
+- **Traffic is not time:** **kernel fusion** cut DRAM traffic **16.8×** on its own yet was no faster at any locked clock, because the unfused kernels were limited by shared-memory instruction throughput.
+- **A laptop power cap reverses results:** under 55 W each kernel runs at its own clock (**1755–2460 MHz**), so fusion is 15% faster at equal power but not at equal clock; a simple clock model reproduces the ratio within **0.6%**.
+- **700+ measured runs, 101 profiled kernels**, with measured (not datasheet) ceilings.
+
+<p align="center"><a href="assets/media/gpu-attention-steps.png"><img src="assets/media/gpu-attention-steps.png" width="85%" alt="Attention time per optimization step: 51.9 ms naive to 1.051 ms with FP16 Tensor Cores, 49.4 times end to end" /></a><br><sub><b>Attention, step by step</b> · each arrow is the speed-up of that one step; fusion alone made it slower</sub></p>
+
+<p align="center"><a href="assets/media/gpu-paper-rooflines.png"><img src="assets/media/gpu-paper-rooflines.png" width="100%" alt="Rooflines with measured ceilings: (a) CPU, (b) GPU vector add, dot product and GEMM, (c) GPU attention at N = 2048" /></a><br><sub><b>Rooflines with ceilings measured at locked clocks</b> · (a) CPU, (b) GPU W01–W03, (c) GPU attention with measured DRAM bytes. Filled: my stages; open: vendor libraries</sub></p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center"><a href="assets/media/gpu-paper-traffic-vs-time.png"><img src="assets/media/gpu-paper-traffic-vs-time.png" width="100%" alt="FP32 attention: DRAM traffic 570.4, 34.0, 22.9 MB and time 12.90, 13.80, 4.79 ms" /></a><br><sub><b>Traffic is not time</b> · fusion alone cuts traffic 16.8× and is no faster; register tiling gives 2.88×</sub></td>
+    <td width="50%" valign="top" align="center"><a href="assets/media/gpu-paper-power-cap.png"><img src="assets/media/gpu-paper-power-cap.png" width="100%" alt="SM clock of each attention kernel under the 55 W cap, and fusion-only speed-up at locked clocks and under the cap" /></a><br><sub><b>The power cap reverses the result</b> · 0.92–0.95× at locked clocks, 1.151× under the 55 W cap</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center"><a href="assets/media/gpu-paper-cpu-gemm.png"><img src="assets/media/gpu-paper-cpu-gemm.png" width="100%" alt="CPU GEMM throughput per stage from 0.334 to 414 GFLOP/s against a 496 GFLOP/s peak" /></a><br><sub><b>CPU GEMM at each stage</b> · the compiler and the library did most of the work</sub></td>
+    <td width="50%" valign="top" align="center"><a href="assets/media/gpu-paper-cycles-vs-clock.png"><img src="assets/media/gpu-paper-cycles-vs-clock.png" width="100%" alt="SM cycles per call against achieved SM clock for fusion only, S2a and S2b" /></a><br><sub><b>Why it flips</b> · S2a's cycles grow with clock because its DRAM-bound softmax does not speed up</sub></td>
+  </tr>
+</table>
+
+<p align="center"><a href="assets/media/gpu-paper-optimization-stacks.png"><img src="assets/media/gpu-paper-optimization-stacks.png" width="100%" alt="Share of the relevant ceiling at each optimization step for the dot product, FP32 GEMM and FP16 attention" /></a><br><sub><b>Optimization stacks at equal clock</b> · steps that removed the binding limit paid off; asynchronous copies in FP16 attention made it slower</sub></p>
+
+**CPU vs GPU race** · every version of each task races on one shared clock. The race ends when the slowest version (the simple CPU code) finishes once. Longer bars mean faster code, drawn to true scale. The race slows to ¼ speed halfway through so you can see the differences.
+
+- **Vector add:** the GPU is about **45×** faster than the simple CPU code. Better GPU code doesn't help, because memory speed is the limit.
+- **Dot product:** smarter GPU code makes it **34.5×** faster, and about **50×** faster than the simple CPU code.
+- **Matrix multiply:** optimising the CPU code makes it **114×** faster. The GPU's Tensor Cores go further: about **6,200×** faster than the simple CPU code and **55×** faster than the best CPU code.
+- **Attention:** fusing the steps into one kernel, then using FP16 Tensor Cores, makes the GPU **50×** faster than its own simple version, and about **1,850×** faster than the simple CPU code.
+
+https://github.com/user-attachments/assets/d3523712-bdd1-449d-b2c5-de477e8fd905
+
+<sub>The race is an earlier run at the laptop's default power settings, not at locked clocks, so its figures differ from the charts above.</sub>
+
+<details>
+<summary><b>Full walkthrough video (72 s)</b> · explains the comparison results: goes over each workload, each optimization step and the CPU vs GPU comparison</summary>
+<br>
+
+https://github.com/user-attachments/assets/09a2eef4-9177-4cbb-a606-08fad9ee938b
+
+</details>
+
+---
+
+<a id="accelerator"></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titles/03-dark.svg">
+  <img src="assets/titles/03-light.svg" width="100%" alt="03 · Systolic-Array GEMM Hardware Accelerator">
+</picture>
+
+<sub><code>Personal project · Nov 2026</code> · complete · <code>SystemVerilog · Python · cocotb · Verilator · Yosys · nextpnr · OpenROAD (SKY130)</code></sub>
+
+**[Results, Comparisons, graphs & code](https://github.com/Fe3w/systolic-array-gemm-accelerator)**
+
+A matrix-multiply engine built from scratch, in the style of a **TPU matrix unit**: a **weight-stationary 8×8 array** of multiply-add units in **SystemVerilog** with **DMA**, **ping-pong buffers**, an int32 accumulator and a command controller, plus a **Python tiling compiler** that splits any **GEMM** into hardware commands and a **cycle-accurate performance model** that predicts the cycle count before the hardware runs.
+
+<p align="center">
+  <img src="assets/media/sysarray-tile.gif" width="560" alt="The systolic array computing one tile, cycle by cycle, from the RTL simulation" /><br>
+  <sub><b>The array at work</b> · one frame per clock cycle (4×4 version, straight from RTL simulation): weights load from the top, inputs flow in from the left, sums flow down</sub>
+</p>
+
+| Result | Value |
+|---|---|
+| Random GEMMs from the tiling compiler matching NumPy | **1,000 / 1,000** (cocotb + Verilator, tests written before each block's RTL) |
+| PE utilization on a 256×256×256 GEMM, with double buffering | **0.44 → 0.78** · **1.77× fewer cycles** |
+| Performance model vs measured hardware cycles | **16 / 16** exact |
+| FPGA flow · Lattice ECP5 (Yosys + nextpnr) | core clock **60.55 → 98.93 MHz** |
+| ASIC flow · SkyWater SKY130 (OpenROAD) | **1.05 mm² core**, placed and routed, timing met at 66.7 MHz |
+
+<p align="center"><a href="assets/media/sysarray-architecture.png"><img src="assets/media/sysarray-architecture.png" width="100%" alt="SysArray architecture: Python compiler sends commands to the controller, DMA moves data between memory, the weight buffer and the ping-pong input buffer, the 8x8 PE array feeds an int32 accumulator" /></a><br><sub><b>Architecture</b> · compiler → controller → DMA → buffers → 8×8 PE array → accumulator</sub></p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="assets/media/sysarray-utilization.png"><img src="assets/media/sysarray-utilization.png" width="100%" alt="PE utilization per layer, first version vs double buffering, with the performance model's prediction" /></a><br><sub><b>Utilization</b> · first version vs double buffering, per layer, with the model's prediction</sub></td>
+    <td width="50%" valign="top"><a href="assets/media/sysarray-roofline.png"><img src="assets/media/sysarray-roofline.png" width="100%" alt="Roofline of the 8x8 array: useful MACs per cycle against arithmetic intensity" /></a><br><sub><b>Roofline</b> · useful MACs per cycle against arithmetic intensity</sub></td>
+  </tr>
+</table>
+
+---
+
 <a id="compilers"></a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/titles/05-dark.svg">
-  <img src="assets/titles/05-light.svg" width="100%" alt="05 · LLVM 20 Loop Vectorization Analyzer">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titles/04-dark.svg">
+  <img src="assets/titles/04-light.svg" width="100%" alt="04 · LLVM 20 Loop Vectorization Analyzer">
 </picture>
 
 <sub><code>Personal project · Nov 2026</code> · complete · <code>C++ · LLVM 20 · compilers · Clang · GCC · ScalarEvolution · DependenceAnalysis · lit / FileCheck · GitHub Actions</code></sub>
@@ -291,6 +252,47 @@ Why did LLVM leave this loop scalar? A **compiler plugin** that runs inside `cla
     <td width="50%" valign="top"><a href="assets/media/lva-interchange-bug.svg"><img src="assets/media/lva-interchange-bug.svg" width="100%" alt="LLVM 20.1.2 loop-interchange wrong-result bug, fixed in LLVM 21" /></a><br><sub><b>LLVM 20.1.2 bug</b> · loop-interchange wrong result, fixed in LLVM 21</sub></td>
   </tr>
 </table>
+
+---
+
+<a id="autonomy"></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titles/05-dark.svg">
+  <img src="assets/titles/05-light.svg" width="100%" alt="05 · Vision-Language-Action Pipeline & Vision-Language Model Fine-Tuning for Robotics">
+</picture>
+
+<sub><code>B.Tech project · 2026</code> · complete · <code>Python · NVIDIA Isaac Sim · PhysX · vision-language models (VLMs) · LoRA · OpenCV · ArUco · Dobot Magician</code></sub>
+
+**[Results, Comparisons, graphs & code](https://github.com/Fe3w/dobot-vlm-vla-pick-place)**
+
+- **40 s → under 8 s** decision time, with **no paid-API dependence**, by **distilling** larger models into **local vision-language models** with **LoRA fine-tuning**.
+- **Consensus** across up to **4** model providers before the arm acts. **Python serial driver** for the Dobot and **ArUco-marker localization**.
+
+<p align="center"><b>Simulation: language-conditioned pick-and-place in NVIDIA Isaac Sim</b><br><sub>Task: <i>"pick up the green cube and place it next to the cylinder"</i>. The vision-language model picks the target and reference objects, the planner routes around the other objects, and the arm places the cube and returns home.</sub></p>
+
+<p align="center"><video src="https://github.com/user-attachments/assets/72f1b7c5-dcc6-4cdb-b394-a746c9420f2f" width="760" controls muted></video></p>
+
+Type a task in **plain English**, such as *"pick up the green cube and place it next to the cylinder"*, and a Dobot Magician carries it out. There is **no training data** and there are **no hand-taught waypoints**. A vision-language model reads the task against an overhead camera image, but it only picks from **numbered tags** on the objects: what to pick, what to place it next to, and what to avoid. It never guesses coordinates. **Camera rays** cast into the scene turn those choices into **3D targets**. **Inverse kinematics** and an **obstacle-aware route planner** then produce a **collision-free path**, and an **automatic check** confirms the object ended up where the task asked. Every task runs in **NVIDIA Isaac Sim** first. On the real arm, an ordinary **phone camera**, calibrated with ArUco markers, **mirrors the table into the simulation**, and the Dobot only replays a path that passed in simulation.
+
+<p align="center"><a href="assets/media/vla-architecture.svg"><img src="assets/media/vla-architecture.svg" width="100%" alt="Vision-Language-Action pipeline: a local vision-language model picks target, reference and relation from tagged objects, 4 providers must agree, camera rays give 3D targets, motion planning and an Isaac Sim check run first, then the real Dobot replays the checked path after a re-scan" /></a><br><sub><b>Vision-Language-Action (VLA) architecture</b> · decide with a vision-language model, check in simulation, then run on the real arm</sub></p>
+
+**On the real Dobot Magician** · phone camera, ArUco markers that map pixels to the robot frame, and live object detection with pick coordinates in mm, checked against the arm's reach envelope
+
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="assets/media/dobot-lab-setup.jpg" width="100%" alt="Dobot Magician on the lab bench with ArUco markers and test objects" /><br><sub><b>Bench setup</b> · Dobot Magician, ArUco markers, test objects</sub></td>
+    <td width="50%" align="center"><img src="assets/media/dobot-aruco-calibration.jpg" width="100%" alt="Numbered ArUco calibration markers detected in the camera image" /><br><sub><b>Calibration</b> · numbered ArUco markers link camera pixels to robot coordinates</sub></td>
+  </tr>
+</table>
+
+<p align="center"><img src="assets/media/dobot-detection-1.jpg" width="100%" alt="Height map and live camera view with detected objects and their robot-frame coordinates" /><br><sub><b>Live detection</b> · height map (left) and camera view (right): each object is labelled with its x / y in mm and checked against the dashed reach rings</sub></p>
+
+<details>
+<summary><b>Second detection frame</b> · the same detection after the objects are rearranged</summary>
+<br>
+<img src="assets/media/dobot-detection-2.jpg" width="100%" alt="The same detection after the objects are rearranged" />
+</details>
 
 ---
 
