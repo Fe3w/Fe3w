@@ -5,16 +5,18 @@
   line (blank line above and below) renders as GitHub's video player.
 -->
 
-<img src="assets/hero.gif" width="100%" alt="Abhishek Singh. GPU and CPU performance, compilers, AI integration, physical AI." />
+<img src="assets/hero.gif" width="100%" alt="Abhishek Singh. Software engineer building applied-AI systems, from system design to GPU kernels and compilers." />
+
+<h3 align="center">Software engineer building applied-AI systems, from system design to the GPU kernels and compilers that make them fast.</h3>
 
 <h4 align="center">Open to roles in Software Development Engineer [SDE] · Applied AI · System design</h4>
 
 <h1 align="center">
   <a href="https://abhishek--singh.pages.dev">Portfolio site ↗</a>
   &nbsp;·&nbsp;
-  <a href="https://cal.com/abhishek-singh-w06otz/15-min-intro-call">Book a call ↗</a>
+  <a href="https://cal.com/abhishek-singh-w06otz/15-min-intro-call">Schedule a Google Meet ↗</a>
 </h1>
-<p align="center"><b>abhishek--singh.pages.dev</b> · projects, demos and results &nbsp;|&nbsp; <b>15 or 30 min Google Meet</b> for roles, interviews or project talks</p>
+<p align="center"><b>abhishek--singh.pages.dev</b> · projects, demos and results &nbsp;|&nbsp; Always up for a chat about software, AI and system design · <b>15 or 30 min</b></p>
 
 ## Work & Experience
 
@@ -28,7 +30,7 @@
 
 ### [About Me](#whoami) · [Skills](#stack) · [Contact](#contact)
 
-**Email:** abhishekp135531@gmail.com · [Portfolio](https://abhishek--singh.pages.dev) · [Book a Google Meet](https://cal.com/abhishek-singh-w06otz/15-min-intro-call) · [LinkedIn](https://www.linkedin.com/in/abhishek-singh-a2003b287/) · [GitHub](https://github.com/Fe3w)
+**Email:** abhishekp135531@gmail.com · [Portfolio](https://abhishek--singh.pages.dev) · [Schedule a Google Meet](https://cal.com/abhishek-singh-w06otz/15-min-intro-call) · [LinkedIn](https://www.linkedin.com/in/abhishek-singh-a2003b287/) · [GitHub](https://github.com/Fe3w)
 
 ---
 
@@ -183,8 +185,8 @@ A matrix-multiply engine built from scratch, in the style of a **TPU matrix unit
 
 A private, voice-first notebook and research assistant. I speak into the phone, in English or Hindi, and about **30 seconds later** the title is on the phone and the note is in my own laptop app: an English title, summary, decisions and next actions, with every item **backed by a quote from what I said**. All note processing runs on **local AI** (Whisper and an LLM on an 8 GB laptop GPU). **Google Cloud is the only backend**: the phone and laptop never talk directly, they swap **end-to-end encrypted** objects through Google Drive's hidden app folder, so the laptop can be off when I record. If a note asks for something, it becomes a **research plan** I approve on the phone. The **multi-agent research pipeline** then runs at the level I pick, from 3 minutes to 6 hours, and **emails a cited PDF report**. A **knowledge graph** links people, projects and ideas across notes.
 
+- **62 of 62** AI-extracted facts **backed by a source quote**, **0 hallucinations**, after **benchmarking 3 local LLMs** on bilingual notes and adding a **quote-grounding check**.
 - **119 s → 29 s** median from "stop recording" to a titled note on the phone (**−75%**), by timing every stage, switching to Drive's change feed and keeping both models loaded in VRAM.
-- **62 of 62** AI-extracted items backed by a verbatim quote, **0 invented facts**, after benchmarking 3 local LLMs on bilingual notes and adding a **quote-grounding check**.
 - **0** notes lost and **0** duplicates when a proxy cut **35%** of connections, using **AES-256-GCM** objects and **UUIDv7 idempotency keys**.
 - **Human-in-the-loop** agent: false automatic runs cut from **5 to 0** on 36 test phrasings, by requiring the model and a **deterministic rule check** to agree.
 - **360+ automated tests** (309 laptop, 54 Android) plus headless-Chrome UI tests, and 22 written decision records.
@@ -365,7 +367,13 @@ https://github.com/user-attachments/assets/fcea9351-c6b0-4003-a7d3-23be096ce114
   <img src="assets/titles/08-light.svg" width="100%" alt="08 · About Me">
 </picture>
 
-**Robotics & Automation** engineering student (Honors in **Embedded Systems**, class of 2027) from Symbiosis Institute of Technology, Pune. I work on two things: making AI run fast, through **GPU kernels, compilers and CPU/GPU architecture**, and putting AI to work, by **integrating LLMs and AI agents into real products** as a forward-deployed engineer. A robotics background adds **physical AI** to the mix.
+**Software engineer** building **applied-AI systems**, from **system design** to the **GPU kernels and compilers** that make them fast. B.Tech in Robotics & Automation (Honors in **Embedded Systems**, class of 2027) from Symbiosis Institute of Technology, Pune.
+
+| **Software engineering** | **Applied AI** |
+|---|---|
+| System design & integration | Multi-agent system design & AI architecture |
+| Automated testing & reliability | Model optimization & distillation |
+| Performance profiling & custom CUDA kernels | Model evaluation & grounding |
 
 ### Open to roles in
 
@@ -380,7 +388,7 @@ B.Tech, Robotics & Automation Engineering (Honors: **Embedded Systems**) · CGPA
 - **Embedded Systems specialization:** ARM Cortex-M4/M7 architecture (NVIC, MPU, AHB/APB buses), STM32 with an RTOS, CAN
 - **Specialization project and papers:** CPU and GPU kernel optimization and Roofline profiling, presented and defended before a review panel; two papers in preparation with my faculty guide ([Project paper draft](https://drive.google.com/file/d/1XhWOYI6mYyLRbKIm25UFTFQibAgZOgr0/view?usp=sharing) · [Review paper draft](https://drive.google.com/file/d/1Iqg1ht8dw_D7Ud5cnDXnYjy3pSv4l__W/view?usp=sharing))
 - **B.Tech project:** Vision-Language-Action (VLA) pipeline for robotic pick-and-place on a Dobot Magician ([GitHub & Video](https://github.com/Fe3w/dobot-vlm-vla-pick-place))
-- **Areas of focus:** GPU and CPU performance, compilers, hardware accelerators, AI integration, robotics and physical AI
+- **Areas of focus:** software engineering, system design, applied AI, GPU and CPU performance, compilers, hardware accelerators
 
 ### Self-paced courses, certifications and competitions
 
@@ -411,9 +419,10 @@ B.Tech, Robotics & Automation Engineering (Honors: **Embedded Systems**) · CGPA
 | **Languages** | C++ · C · Python · CUDA · SystemVerilog |
 | **GPU & CPU performance** | GPU architecture · memory hierarchy · Tensor Cores · OpenMP · AVX2 · NVIDIA Nsight · Intel VTune · Roofline analysis |
 | **Compilers** | LLVM · Clang · GCC |
-| **AI integration** | AI agents · LLM evals & guardrails · retrieval with citations · local LLMs (Ollama) · Google Cloud integration · Claude Code |
+| **Software engineering** | System design & integration · automated testing & reliability · performance profiling · SQLite |
+| **Applied AI** | Multi-agent system design · AI architecture · model evaluation & grounding · retrieval with citations · local LLMs (Ollama) · Google Cloud integration · Claude Code |
 | **Model optimization** | LoRA fine-tuning · knowledge distillation · quantized inference · vision-language model latency **40 s → under 8 s** |
-| **Robotics & physical AI** | ROS 2 · Gazebo · NVIDIA Isaac Sim · NVIDIA Isaac Lab · OpenCV |
+| **Robotics & simulation** | ROS 2 · Gazebo · NVIDIA Isaac Sim · NVIDIA Isaac Lab · OpenCV |
 | **Embedded** | STM32 (ARM Cortex-M) · ESP32 · RTOS · CAN |
 | **Tools** | Linux · Git · GitHub Actions · MATLAB/Simulink · SolidWorks · Fusion 360 |
 
@@ -428,15 +437,15 @@ B.Tech, Robotics & Automation Engineering (Honors: **Embedded Systems**) · CGPA
 
 <div align="center">
 
-**Working on GPU/CPU performance, compilers, AI integration or physical AI? Say hello.**
+**Always up for a chat about software, AI and system design. Send an email or schedule a Google Meet.**
 
 **Email:** abhishekp135531@gmail.com
 
-<h1 align="center"><a href="https://abhishek--singh.pages.dev">Portfolio site ↗</a> &nbsp;·&nbsp; <a href="https://cal.com/abhishek-singh-w06otz/15-min-intro-call">Book a call ↗</a></h1>
+<h1 align="center"><a href="https://abhishek--singh.pages.dev">Portfolio site ↗</a> &nbsp;·&nbsp; <a href="https://cal.com/abhishek-singh-w06otz/15-min-intro-call">Schedule a Google Meet ↗</a></h1>
 
 [Email](mailto:abhishekp135531@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abhishek-singh-a2003b287/) · [GitHub](https://github.com/Fe3w) · [LeetCode](https://leetcode.com/u/Abhishek_P_S_/) · [X](https://x.com/Fe3ws_)
 
-`GPU & CPU PERFORMANCE & ARCHITECTURE · COMPILERS (LLVM, GCC) · AI INTEGRATION & AGENTS · ROBOTICS & PHYSICAL AI` · Pune, Maharashtra, IN
+`SOFTWARE ENGINEERING · APPLIED AI · SYSTEM DESIGN · GPU & COMPILER PERFORMANCE` · Pune, Maharashtra, IN
 
 <br>
 
