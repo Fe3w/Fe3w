@@ -11,28 +11,21 @@
   <img src="assets/banner-light.png" width="100%" alt="Abhishek Singh. Software engineering, applied AI and system design: applied-AI systems, from system design to the GPU kernels and compilers that make them fast.">
 </picture>
 
-<h4 align="center">Open to roles in Software Development Engineer [SDE] · Applied AI · System design</h4>
-
-<h1 align="center">
-  <a href="https://abhishek--singh.pages.dev">Portfolio site ↗</a>
-  &nbsp;·&nbsp;
-  <a href="https://cal.com/abhishek-singh-w06otz/15-min-intro-call">Schedule a Google Meet ↗</a>
-</h1>
-<p align="center"><b>abhishek--singh.pages.dev</b> · projects, demos and results &nbsp;|&nbsp; Always up for a chat about software, AI and system design · <b>15 or 30 min</b></p>
+<h3 align="center">Portfolio site: <a href="https://abhishek--singh.pages.dev">abhishek--singh.pages.dev</a></h3>
 
 ## Work & Experience
 
-### 01 · [AI Research Agent & Voice-Activated Notes, Running on Local LLMs](#voice-notes)<br><sub>Ollama · local LLMs · AI agent orchestration · human-in-the-loop · Google OAuth · cloud API integration · end-to-end encryption</sub>
-### 02 · [GPU & CPU Performance Optimization for AI Workloads, Two Papers & Project](#performance)<br><sub>CUDA · Tensor Cores · NVIDIA Nsight · Intel VTune · OpenMP · AVX2</sub>
-### 03 · [Systolic-Array GEMM Hardware Accelerator](#accelerator)<br><sub>SystemVerilog · simulation · FPGA · ASIC</sub>
-### 04 · [LLVM 20 Loop Vectorization Analyzer](#compilers)<br><sub>C++ · LLVM 20 · compilers · GCC</sub>
-### 05 · [Vision-Language-Action (VLA) Pipeline & Vision-Language Model Fine-Tuning for Robotics](#autonomy)<br><sub>vision-language models · LoRA fine-tuning · model distillation · inference optimization · NVIDIA Isaac Sim</sub>
-### 06 · [Design Lead & Team Co-Head · DD Robocon 2026 National Finals](#leadership)<br><sub>national-level robotics competition · team coordination · dispute resolution · recruitment and mentoring · CAD design and integration</sub>
+### 01 · [AI Research Agent & Voice-Activated Notes](#voice-notes)<br><sub>multi-agent orchestration · LLM evaluation & grounding (0 hallucinations) · local LLMs (Ollama, Whisper) · Google Cloud integration · end-to-end encryption</sub>
+### 02 · [GPU & CPU Performance Optimization for AI Workloads](#performance)<br><sub>custom CUDA kernels · Tensor Cores · performance profiling (NVIDIA Nsight, Intel VTune) · OpenMP · AVX2 · two papers in preparation</sub>
+### 03 · [Systolic-Array GEMM Hardware Accelerator](#accelerator)<br><sub>SystemVerilog · Python tiling compiler · cycle-accurate simulation · FPGA · ASIC</sub>
+### 04 · [LLVM 20 Loop Vectorization Analyzer](#compilers)<br><sub>C++ · LLVM 20 compiler plugin · static analysis · automated testing (lit, FileCheck) · GCC</sub>
+### 05 · [Vision-Language-Action Robot: Pick-and-Place from Plain English](#autonomy)<br><sub>model distillation (LoRA) · vision-language models · synthetic data generation · inference optimization · NVIDIA Isaac Sim</sub>
+### 06 · [Design Lead & Team Co-Head · DD Robocon 2026 National Finals](#leadership)<br><sub>team grown from 6 to 55 · cross-team coordination · recruitment and mentoring · CAD design and integration</sub>
 ### 07 · [Robotics Builds: Computer Vision, ROS 2 & CAD](#builds)<br><sub>OpenCV · ROS 2 · Gazebo · CAD design (SolidWorks) · ESP32 · MQTT</sub>
 
 ### [About Me](#whoami) · [Skills](#stack) · [Contact](#contact)
 
-**Email:** abhishekp135531@gmail.com · [Portfolio](https://abhishek--singh.pages.dev) · [Schedule a Google Meet](https://cal.com/abhishek-singh-w06otz/15-min-intro-call) · [LinkedIn](https://www.linkedin.com/in/abhishek-singh-a2003b287/) · [GitHub](https://github.com/Fe3w)
+**Email:** abhishekp135531@gmail.com · [Portfolio](https://abhishek--singh.pages.dev) · [LinkedIn](https://www.linkedin.com/in/abhishek-singh-a2003b287/) · [GitHub](https://github.com/Fe3w)
 
 ---
 
@@ -40,7 +33,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/titles/01-dark.svg">
-  <img src="assets/titles/01-light.svg" width="100%" alt="01 · AI Research Agent & Voice-Activated Notes, Running on Local LLMs">
+  <img src="assets/titles/01-light.svg" width="100%" alt="01 · AI Research Agent & Voice-Activated Notes">
 </picture>
 
 <sub><code>Personal project · in daily use · code private · 2026</code> · <code>AI agents · Ollama · Whisper · local + free cloud LLMs · Python · Kotlin (Android) · Preact · SQLite · Google OAuth · Google Drive API · AES-256-GCM · SearXNG</code></sub>
@@ -259,7 +252,7 @@ Why did LLVM leave this loop scalar? A **compiler plugin** that runs inside `cla
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/titles/05-dark.svg">
-  <img src="assets/titles/05-light.svg" width="100%" alt="05 · Vision-Language-Action Pipeline & Vision-Language Model Fine-Tuning for Robotics">
+  <img src="assets/titles/05-light.svg" width="100%" alt="05 · Vision-Language-Action Robot: Pick-and-Place from Plain English">
 </picture>
 
 <sub><code>B.Tech project · 2026</code> · complete · <code>Python · NVIDIA Isaac Sim · PhysX · vision-language models (VLMs) · LoRA · OpenCV · ArUco · Dobot Magician</code></sub>

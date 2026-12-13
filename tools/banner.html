@@ -1,29 +1,26 @@
 <!doctype html><html><head><meta charset="utf-8">
-<!-- Profile banner. Render: node -e "...playwright..." (see README comment). ?theme=dark for the dark variant -->
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<!-- Profile banner, rendered to assets/banner-light.png and assets/banner-dark.png (?theme=dark) at 2x. -->
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fff;--ink:#16181d;--sub:#30343c;--tile:#f6f5f2;--acc:#1d4ed8;--line:#e2e0da}
-.dark{--bg:#0d1117;--ink:#f0f3f6;--sub:#c3c9d1;--tile:#161b22;--acc:#6f9bff;--line:#30363d}
-body{margin:0;width:1280px;height:460px;font-family:'IBM Plex Sans',sans-serif;background:var(--bg);color:var(--ink)}
-.c{box-sizing:border-box;width:1280px;height:460px;padding:56px 64px;display:grid;grid-template-columns:1fr 560px;gap:56px;align-items:center;border:1px solid var(--line);border-top:8px solid var(--acc)}
-h1{font-size:88px;font-weight:700;line-height:.95;letter-spacing:-2.5px;margin:0 0 24px}
-.r{font-size:23px;white-space:nowrap;font-weight:600;color:var(--acc);margin:0 0 16px}
-.s{font-size:21px;color:var(--sub);line-height:1.45;margin:0 0 22px;text-wrap:balance}
-.u{font-family:'IBM Plex Mono',monospace;font-size:17px;color:var(--sub);margin:0}
-.g{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.k{background:var(--tile);border-radius:4px;padding:18px 20px}
-.k s{display:block;text-decoration:none;font-size:17px;font-weight:600}
-.k b{display:block;white-space:nowrap;font-size:40px;color:var(--acc);margin:4px 0 2px;line-height:1.1}
-.k i{display:block;font-style:normal;font-size:16px;color:var(--sub);line-height:1.35}
+:root{--bg:#fff;--ink:#16181d;--sub:#4a4f58;--acc:#1d4ed8;--line:#dcdad4}
+.dark{--bg:#0d1117;--ink:#f0f3f6;--sub:#a9b1bb;--acc:#7aa2ff;--line:#30363d}
+body{margin:0;width:1280px;height:400px;font-family:'IBM Plex Sans',sans-serif;background:var(--bg);color:var(--ink)}
+.c{box-sizing:border-box;width:1280px;height:400px;padding:0 56px;display:grid;grid-template-columns:1fr 500px;gap:56px;align-items:center}
+h1{font-size:84px;font-weight:700;line-height:1;letter-spacing:-2.5px;margin:0 0 22px;white-space:nowrap}
+.r{font-size:23px;font-weight:600;margin:0 0 12px;white-space:nowrap}
+.s{font-size:21px;color:var(--sub);line-height:1.45;margin:0;max-width:560px}
+.g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:40px;row-gap:26px}
+.k{border-top:1px solid var(--line);padding-top:14px}
+.k b{display:block;white-space:nowrap;font-size:40px;font-weight:700;color:var(--acc);line-height:1.1;letter-spacing:-.5px}
+.k i{display:block;text-wrap:balance;font-style:normal;font-size:17px;color:var(--sub);line-height:1.4;margin-top:4px}
 </style></head><body><div class="c"><div>
-<h1>Abhishek<br>Singh</h1>
+<h1>Abhishek Singh</h1>
 <p class="r">Software engineering · Applied AI · System design</p>
-<p class="s">Applied-AI systems, from system design to the GPU kernels and compilers that make them fast.</p>
-<p class="u">abhishek--singh.pages.dev</p>
+<p class="s">Building applied-AI systems, from system design to the GPU kernels and compilers that make them fast.</p>
 </div><div class="g">
-<div class="k"><s>Agent orchestration</s><b>62 / 62</b><i>facts grounded, 0 hallucinations</i></div>
-<div class="k"><s>Model optimization</s><b>40 s → 8 s</b><i>5× lower inference latency</i></div>
-<div class="k"><s>GPU kernels</s><b>49.4×</b><i>faster attention in CUDA</i></div>
-<div class="k"><s>Compiler analysis</s><b>93.3%</b><i>agreement with LLVM 20</i></div>
+<div class="k"><b>62 / 62</b><i>facts source-grounded, with 0 hallucinations</i></div>
+<div class="k"><b>40 s → 8 s</b><i>inference latency, via model distillation</i></div>
+<div class="k"><b>49.4×</b><i>faster attention with custom CUDA kernels</i></div>
+<div class="k"><b>93.3%</b><i>agreement with LLVM 20, from my compiler plugin</i></div>
 </div></div>
 <script>if(location.search.includes('dark'))document.body.classList.add('dark')</script></body></html>
