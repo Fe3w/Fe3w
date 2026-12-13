@@ -8,11 +8,11 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 TITLES = [
-    ("01", "GPU & CPU Performance Optimization for AI Workloads"),
-    ("02", "Vision-Language-Action Pipeline & Vision-Language Model Fine-Tuning for Robotics"),
+    ("01", "AI Research Agent & Voice-Activated Notes, Running on Local LLMs"),
+    ("02", "GPU & CPU Performance Optimization for AI Workloads"),
     ("03", "Systolic-Array GEMM Hardware Accelerator"),
-    ("04", "AI Research Agent & Voice-Activated Notes, Running on Local LLMs"),
-    ("05", "LLVM 20 Loop Vectorization Analyzer"),
+    ("04", "LLVM 20 Loop Vectorization Analyzer"),
+    ("05", "Vision-Language-Action Pipeline & Vision-Language Model Fine-Tuning for Robotics"),
     ("06", "Design Lead & Team Co-Head · DD Robocon 2026 National Finals"),
     ("07", "Robotics Builds: Computer Vision, ROS 2 & CAD"),
     ("08", "About Me"),
