@@ -11,7 +11,12 @@
   <img src="assets/banner-light.png" width="100%" alt="Abhishek Singh. Software engineering, applied AI and system design: applied-AI systems, from system design to the GPU kernels and compilers that make them fast.">
 </picture>
 
-<h3 align="center">Portfolio site: <a href="https://abhishek--singh.pages.dev">abhishek--singh.pages.dev</a></h3>
+<a href="https://abhishek--singh.pages.dev">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.png">
+    <img src="assets/portfolio-light.png" width="100%" alt="Portfolio site: abhishek--singh.pages.dev">
+  </picture>
+</a>
 
 ## Work & Experience
 
