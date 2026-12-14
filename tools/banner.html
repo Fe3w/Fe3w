@@ -1,26 +1,28 @@
 <!doctype html><html><head><meta charset="utf-8">
-<!-- Profile banner, rendered to assets/banner-light.png and assets/banner-dark.png (?theme=dark) at 2x. -->
+<!-- Profile banner, rendered to assets/banner-light.png and assets/banner-dark.png (?theme=dark) at 2x.
+     Text mirrors the portfolio site's first screen (src/components/Hero.astro). -->
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fff;--ink:#16181d;--sub:#4a4f58;--acc:#1d4ed8;--line:#dcdad4}
-.dark{--bg:#0d1117;--ink:#f0f3f6;--sub:#a9b1bb;--acc:#7aa2ff;--line:#30363d}
-body{margin:0;width:1280px;height:400px;font-family:'IBM Plex Sans',sans-serif;background:var(--bg);color:var(--ink)}
-.c{box-sizing:border-box;width:1280px;height:400px;padding:0 56px;display:grid;grid-template-columns:1fr 500px;gap:56px;align-items:center}
-h1{font-size:84px;font-weight:700;line-height:1;letter-spacing:-2.5px;margin:0 0 22px;white-space:nowrap}
-.r{font-size:23px;font-weight:600;margin:0 0 12px;white-space:nowrap}
-.s{font-size:21px;color:var(--sub);line-height:1.45;margin:0;max-width:560px}
-.g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:48px;row-gap:34px}
-.k{}
-.k b{display:block;white-space:nowrap;font-size:40px;font-weight:700;color:var(--ink);line-height:1.1;letter-spacing:-.5px}
-.k i{display:block;text-wrap:balance;font-style:normal;font-size:17px;color:var(--sub);line-height:1.4;margin-top:4px}
+:root{--bg:#fff;--ink:#16181d;--sub:#30343c;--mut:#5b616e}
+.dark{--bg:#0d1117;--ink:#f0f3f6;--sub:#c9d1d9;--mut:#9aa4af}
+body{margin:0;width:1280px;font-family:'IBM Plex Sans',sans-serif;background:var(--bg);color:var(--ink)}
+.c{box-sizing:border-box;width:1280px;padding:44px 56px;display:grid;grid-template-columns:540px minmax(0,1fr);gap:52px;align-items:center}
+h1{font-size:76px;font-weight:700;line-height:1;letter-spacing:-2.5px;margin:0 0 20px;white-space:nowrap}
+.r{font-size:21px;font-weight:600;margin:0 0 14px;white-space:nowrap}
+.s{font-size:21px;font-weight:500;line-height:1.45;margin:0;color:var(--ink);text-wrap:pretty}
+.g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:36px;row-gap:30px}
+.a{font-size:16px;font-weight:600;color:var(--mut);margin:0 0 2px}
+.v{font-size:36px;font-weight:700;line-height:1.1;letter-spacing:-.5px;margin:0 0 6px;white-space:nowrap}
+.l{font-size:16.5px;line-height:1.42;color:var(--sub);margin:0;text-wrap:pretty}
+.l b{color:var(--ink);font-weight:600}
 </style></head><body><div class="c"><div>
 <h1>Abhishek Singh</h1>
 <p class="r">Software engineering · Applied AI · System design</p>
-<p class="s">Building applied-AI systems, from system design to the GPU kernels and compilers that make them fast.</p>
+<p class="s">Software engineer building applied-AI systems, from system design to the GPU kernels and compilers that make them fast.</p>
 </div><div class="g">
-<div class="k"><b>62 / 62</b><i>facts source-grounded, with 0 hallucinations</i></div>
-<div class="k"><b>40 s → 8 s</b><i>inference latency, via model distillation</i></div>
-<div class="k"><b>49.4×</b><i>faster attention with custom CUDA kernels</i></div>
-<div class="k"><b>93.3%</b><i>agreement with LLVM 20, from my compiler plugin</i></div>
+<div><p class="a">Model optimization</p><p class="v">40 s → 8 s</p><p class="l"><b>5× lower inference latency</b>, by <b>distilling vision-language models</b> into small local ones with <b>LoRA</b></p></div>
+<div><p class="a">Multi&#8209;agent orchestration</p><p class="v">62 / 62</p><p class="l">facts <b>backed by a source quote</b> with <b>0&nbsp;hallucinations</b>, in a <b>multi&#8209;agent research pipeline</b> after <b>benchmarking 3 local LLMs</b></p></div>
+<div><p class="a">GPU kernel optimization</p><p class="v">49.4×</p><p class="l"><b>faster attention</b>, by <b>profiling and tuning custom CUDA kernels</b> step by step up to <b>Tensor Cores</b></p></div>
+<div><p class="a">Compiler analysis</p><p class="v">93.3%</p><p class="l"><b>agreement with LLVM 20</b> on why loops don’t vectorize, from a <b>static&#8209;analysis tool</b> I built in <b>C++</b></p></div>
 </div></div>
 <script>if(location.search.includes('dark'))document.body.classList.add('dark')</script></body></html>
