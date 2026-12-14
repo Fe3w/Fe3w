@@ -1,14 +1,14 @@
 <!--
   Style: white, greys and cobalt blue; IBM Plex Sans, matching abhishek--singh.pages.dev.
-  Banner: tools/banner.html rendered to assets/banner-light.png and assets/banner-dark.png (add ?theme=dark).
+  Banner: tools/banner.html rendered to assets/banner-v3-light.png and assets/banner-v3-dark.png (add ?theme=dark).
   Section title bars: python tools/make_titles.py
   Videos: a bare https://github.com/user-attachments/assets/<id> URL on its own
   line (blank line above and below) renders as GitHub's video player.
 -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img src="assets/banner-light.png" width="100%" alt="Abhishek Singh. Software engineering, applied AI and system design: applied-AI systems, from system design to the GPU kernels and compilers that make them fast.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-v3-dark.png">
+  <img src="assets/banner-v3-light.png" width="100%" alt="Abhishek Singh. Software engineering, applied AI and system design: applied-AI systems, from system design to the GPU kernels and compilers that make them fast.">
 </picture>
 
 <a href="https://abhishek--singh.pages.dev">
