@@ -8,16 +8,19 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 TITLES = [
-    ("01", "Personal Assistant & Journal: Voice-First AI Workspace with a Research Agent Team"),
-    ("02", "GPU & CPU Performance Optimization for AI Workloads"),
-    ("03", "Systolic-Array GEMM Hardware Accelerator"),
-    ("04", "LLVM 20 Loop Vectorization Analyzer"),
-    ("05", "Vision-Language-Action Robot: Pick-and-Place from Plain English"),
-    ("06", "Design Lead & Team Co-Head · DD Robocon 2026 National Finals"),
-    ("07", "Robotics Builds: Computer Vision, ROS 2 & CAD"),
-    ("08", "About Me"),
-    ("09", "Skills"),
-    ("10", "Contact"),
+    ("01", "Master Control: Secure Control Plane for Autonomous Agents"),
+    ("02", "Personal Assistant & Journal: Voice-First Workspace with a Multi-Agent Research Team"),
+    ("03", "Operator & Executor: Autonomous Web Agent with Human Approval"),
+    ("04", "Engineer & Builder Team: Sandboxed Multi-Agent Coding Team"),
+    ("05", "GPU & CPU Performance Optimization for AI Workloads"),
+    ("06", "Systolic-Array GEMM Hardware Accelerator"),
+    ("07", "LLVM 20 Loop Vectorization Analyzer"),
+    ("08", "Vision-Language-Action Robot: Pick-and-Place from Plain English"),
+    ("09", "Design Lead & Team Co-Head · DD Robocon 2026 National Finals"),
+    ("10", "Robotics Builds: Computer Vision, ROS 2 & CAD"),
+    ("11", "About Me"),
+    ("12", "Skills"),
+    ("13", "Contact"),
 ]
 FONT = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
 MONO = "'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace"
@@ -55,7 +58,7 @@ def svg(num, text, bar, fg, dim):
             f"{body}</svg>\n")
 
 
-LINKED = {"01", "02", "03", "04", "05", "06"}  # these bars open the project's page on the website
+LINKED = {f"{n:02d}" for n in range(1, 10)}  # these bars open the project's page on the website
 BLACK, GOLD = "#0b0b0c", "#d4af37"
 
 

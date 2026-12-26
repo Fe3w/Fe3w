@@ -22,21 +22,45 @@
 
 **Each title opens the detailed project page on my portfolio site.**
 
-### 01 · [Personal Assistant & Journal: Voice-First AI Workspace with a Research Agent Team](https://abhishek--singh.pages.dev/projects/ai-research-agent/)<br><sub>Multi-agent orchestration · Python · Kotlin (Android) · FastAPI · SQLite · Whisper · Gemma 4 (Ollama) · AES-256-GCM</sub>
-### 02 · [GPU & CPU Performance Optimization for AI Workloads](https://abhishek--singh.pages.dev/projects/gpu-cpu-performance/)<br><sub>CUDA · Tensor Cores · C++ · OpenMP · AVX2 · NVIDIA Nsight · Intel VTune · Roofline</sub>
-### 03 · [Systolic-Array GEMM Hardware Accelerator](https://abhishek--singh.pages.dev/projects/systolic-array-accelerator/)<br><sub>SystemVerilog · Python tiling compiler · cocotb · Verilator · Yosys · OpenROAD</sub>
-### 04 · [LLVM 20 Loop Vectorization Analyzer](https://abhishek--singh.pages.dev/projects/llvm-loop-analyzer/)<br><sub>C++ · LLVM 20 compiler plugin · static analysis · lit · FileCheck</sub>
-### 05 · [Vision-Language-Action Robot: Pick-and-Place from Plain English](https://abhishek--singh.pages.dev/projects/vla-pipeline/)<br><sub>Python · NVIDIA Isaac Sim · vision-language models · LoRA · OpenCV · Dobot Magician</sub>
-### 06 · [Design Lead & Team Co-Head · DD Robocon 2026 National Finals](https://abhishek--singh.pages.dev/projects/robocon/)<br><sub>Leadership · CAD · mechanism design · fabrication · robot integration · Jan to Jun 2026</sub>
-### 07 · [Robotics Builds: Computer Vision, ROS 2 & CAD](#builds)<br><sub>OpenCV · ROS 2 · Gazebo · CAD design (SolidWorks) · ESP32 · MQTT</sub>
+**Autonomous Agent Platform with a Secure Control Plane:** four connected AI applications
+
+### 01 · [Master Control: Secure Control Plane for Autonomous Agents](https://abhishek--singh.pages.dev/projects/master-control/)<br><sub>Agent orchestration · Python · FastAPI · Kotlin (Android) · signed approvals · Tailscale</sub>
+### 02 · [Personal Assistant & Journal: Voice-First Workspace with a Multi-Agent Research Team](https://abhishek--singh.pages.dev/projects/ai-research-agent/)<br><sub>Multi-agent orchestration · Python · Kotlin (Android) · FastAPI · SQLite · Whisper · Gemma 4 (Ollama) · AES-256-GCM</sub>
+### 03 · [Operator & Executor: Autonomous Web Agent with Human Approval](https://abhishek--singh.pages.dev/projects/operator-executor/)<br><sub>Autonomous agents · Python · Playwright · Chrome extension · Ollama (Qwen 3.5, Gemma 4) · SQLite</sub>
+### 04 · [Engineer & Builder Team: Sandboxed Multi-Agent Coding Team](https://abhishek--singh.pages.dev/projects/engineer-builder-team/)<br><sub>Multi-agent coding · Claude, Codex and Gemini agents · Python bridge · bubblewrap · Landlock · Git</sub>
+
+**Performance, Compilers & Hardware**
+
+### 05 · [GPU & CPU Performance Optimization for AI Workloads](https://abhishek--singh.pages.dev/projects/gpu-cpu-performance/)<br><sub>CUDA · Tensor Cores · C++ · OpenMP · AVX2 · NVIDIA Nsight · Intel VTune · Roofline</sub>
+### 06 · [Systolic-Array GEMM Hardware Accelerator](https://abhishek--singh.pages.dev/projects/systolic-array-accelerator/)<br><sub>SystemVerilog · Python tiling compiler · cocotb · Verilator · Yosys · OpenROAD</sub>
+### 07 · [LLVM 20 Loop Vectorization Analyzer](https://abhishek--singh.pages.dev/projects/llvm-loop-analyzer/)<br><sub>C++ · LLVM 20 compiler plugin · static analysis · lit · FileCheck</sub>
+
+**Robotics & Engineering Leadership**
+
+### 08 · [Vision-Language-Action Robot: Pick-and-Place from Plain English](https://abhishek--singh.pages.dev/projects/vla-pipeline/)<br><sub>Python · NVIDIA Isaac Sim · vision-language models · LoRA · OpenCV · Dobot Magician</sub>
+### 09 · [Design Lead & Team Co-Head · DD Robocon 2026 National Finals](https://abhishek--singh.pages.dev/projects/robocon/)<br><sub>Leadership · CAD · mechanism design · fabrication · robot integration · Jan to Jun 2026</sub>
+### 10 · [Robotics Builds: Computer Vision, ROS 2 & CAD](#builds)<br><sub>OpenCV · ROS 2 · Gazebo · CAD design (SolidWorks) · ESP32 · MQTT</sub>
 
 ### [About Me](#whoami) · [Skills](#stack) · [Contact](#contact)
 
 ---
 
+<a id="master-control"></a>
+
+<a href="https://abhishek--singh.pages.dev/projects/master-control/"><picture><source media="(max-width: 700px)" srcset="assets/titles/01-link-tall.svg"><img src="assets/titles/01-link.svg" width="100%" alt="01 · Master Control: Secure Control Plane for Autonomous Agents. Click for the detailed view on my portfolio site"></picture></a>
+
+- **21 s from a request on the phone to the result**, with one control plane for three agent applications, on the web and in an Android app.
+- **0 of about 70 attack requests got through**, by checking identity, age and version of every request.
+- **Cryptographically signed approvals** with a fingerprint, each bound to the exact version the user has read.
+- **Deterministic by design:** a fixed command allowlist and no AI model in the decision path.
+
+<a href="https://abhishek--singh.pages.dev/projects/master-control/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/media/master-control-architecture-dark.svg"><img src="assets/media/master-control-architecture.svg" width="100%" alt="System architecture: Android app and web dashboard send requests over a private network to the verifier and the command allowlist, which reach the Assistant, the Operator and the Engineer"></picture></a>
+
+---
+
 <a id="voice-notes"></a>
 
-<a href="https://abhishek--singh.pages.dev/projects/ai-research-agent/"><picture><source media="(max-width: 700px)" srcset="assets/titles/01-link-tall.svg"><img src="assets/titles/01-link.svg" width="100%" alt="01 · Personal Assistant &amp; Journal: Voice-First AI Workspace with a Research Agent Team. Click for the detailed view on my portfolio site"></picture></a>
+<a href="https://abhishek--singh.pages.dev/projects/ai-research-agent/"><picture><source media="(max-width: 700px)" srcset="assets/titles/02-link-tall.svg"><img src="assets/titles/02-link.svg" width="100%" alt="02 · Personal Assistant &amp; Journal: Voice-First Workspace with a Multi-Agent Research Team. Click for the detailed view on my portfolio site"></picture></a>
 
 Turns speech into structured notes and cited research reports, with AI models that run on the user's own laptop.
 
@@ -45,18 +69,44 @@ Turns speech into structured notes and cited research reports, with AI models th
 - **5 → 0 research jobs started by mistake** on 36 test phrases, by requiring the model and a fixed rule to agree.
 - **Planner, reader, gap-check and writer agents** work in time-limited rounds and deliver a cited PDF report.
 
-<a href="https://abhishek--singh.pages.dev/projects/ai-research-agent/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/media/voice-notes-architecture-dark.svg"><source media="(max-width: 700px)" srcset="assets/media/voice-notes-architecture.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/media/voice-notes-architecture-dark.svg"><img src="assets/media/voice-notes-architecture.svg" width="100%" alt="System architecture: phone app, encrypted sync, notes database, worker, local AI models and online services, with numbered scaling bottlenecks"></picture></a>
+<a href="https://abhishek--singh.pages.dev/projects/ai-research-agent/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/media/voice-notes-architecture-dark.svg"><img src="assets/media/voice-notes-architecture.svg" width="100%" alt="System architecture: phone app, encrypted sync, notes database, worker, local AI models and online services, with numbered scaling bottlenecks"></picture></a>
+
+---
+
+<a id="operator"></a>
+
+<a href="https://abhishek--singh.pages.dev/projects/operator-executor/"><picture><source media="(max-width: 700px)" srcset="assets/titles/03-link-tall.svg"><img src="assets/titles/03-link.svg" width="100%" alt="03 · Operator &amp; Executor: Autonomous Web Agent with Human Approval. Click for the detailed view on my portfolio site"></picture></a>
+
+- **24 of 25 decisions right** with a local model on an 8 GB GPU, by benchmarking three local models.
+- **The model proposes, code decides:** a policy engine allows a step, asks the user or refuses it.
+- **Works in the user's own signed-in Chrome** after the plan is approved, with proof from the page for each result.
+- **62 °C at most** in the first real tasks, by setting rests from the live GPU temperature.
+
+<a href="https://abhishek--singh.pages.dev/projects/operator-executor/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/media/operator-architecture-dark.svg"><img src="assets/media/operator-architecture.svg" width="100%" alt="System architecture: execution loop, policy engine, local model, Chrome session and evidence store"></picture></a>
+
+---
+
+<a id="engineer"></a>
+
+<a href="https://abhishek--singh.pages.dev/projects/engineer-builder-team/"><picture><source media="(max-width: 700px)" srcset="assets/titles/04-link-tall.svg"><img src="assets/titles/04-link.svg" width="100%" alt="04 · Engineer &amp; Builder Team: Sandboxed Multi-Agent Coding Team. Click for the detailed view on my portfolio site"></picture></a>
+
+- **9 of 9 attempts by an agent to approve its own work were blocked**, by a bridge that rejects every caller from inside the sandbox.
+- **Lead agent, workers and a reviewer** from Claude, Codex and Gemini turn an idea into tested code.
+- **Two approvals by the user:** the brief before the work and the merge after it.
+- **Sandboxed** with bubblewrap and Landlock, around the open-source coordinator Infinitary.
+
+<a href="https://abhishek--singh.pages.dev/projects/engineer-builder-team/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/media/engineer-architecture-dark.svg"><img src="assets/media/engineer-architecture.svg" width="100%" alt="System architecture: Master Control, API bridge, lead agent, workers and reviewer in a sandbox, and the user's repository"></picture></a>
 
 ---
 
 <a id="performance"></a>
 
-<a href="https://abhishek--singh.pages.dev/projects/gpu-cpu-performance/"><picture><source media="(max-width: 700px)" srcset="assets/titles/02-link-tall.svg"><img src="assets/titles/02-link.svg" width="100%" alt="02 · GPU &amp; CPU Performance Optimization for AI Workloads. Click for the detailed view on my portfolio site"></picture></a>
+<a href="https://abhishek--singh.pages.dev/projects/gpu-cpu-performance/"><picture><source media="(max-width: 700px)" srcset="assets/titles/05-link-tall.svg"><img src="assets/titles/05-link.svg" width="100%" alt="05 · GPU &amp; CPU Performance Optimization for AI Workloads. Click for the detailed view on my portfolio site"></picture></a>
 
 - **49.4× faster GPU attention** (51.9 → 1.051 ms) than a naive CUDA kernel, by removing one measured bottleneck at a time.
 - **137× faster CPU matrix multiply** than one thread at `-O0` (113× over `-O2`), mostly from blocking and threads (31.4×).
 - **16.8× less DRAM traffic saved no time**, and a laptop power cap can reverse results.
-- **2 papers:** [project paper](https://drive.google.com/file/d/1XhWOYI6mYyLRbKIm25UFTFQibAgZOgr0/view?usp=sharing), submitted to Computing and Informatics (December 2026) · [review paper](https://drive.google.com/file/d/1Iqg1ht8dw_D7Ud5cnDXnYjy3pSv4l__W/view?usp=sharing), under internal review at SIT Pune. <sub>The linked files may be out of date.</sub>
+- **2 papers:** [project paper](https://drive.google.com/file/d/1XhWOYI6mYyLRbKIm25UFTFQibAgZOgr0/view?usp=sharing), submitted to the journal **Computing and Informatics** (December 2026) · [review paper](https://drive.google.com/file/d/1Iqg1ht8dw_D7Ud5cnDXnYjy3pSv4l__W/view?usp=sharing), under internal review at SIT Pune. <sub>The linked files may be out of date.</sub>
 
 <a href="https://abhishek--singh.pages.dev/projects/gpu-cpu-performance/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/media/gpu-platform-dark.svg"><source media="(max-width: 700px)" srcset="assets/media/gpu-platform.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/media/gpu-platform-dark.svg"><img src="assets/media/gpu-platform.svg" width="100%" alt="Test platform: the laptop's CPU and GPU with their memory levels and measured limits"></picture></a>
 
@@ -66,12 +116,12 @@ Code: [github.com/Fe3w/GPU-CPU-Performance-Profiling_and-Optimization](https://g
 
 <a id="accelerator"></a>
 
-<a href="https://abhishek--singh.pages.dev/projects/systolic-array-accelerator/"><picture><source media="(max-width: 700px)" srcset="assets/titles/03-link-tall.svg"><img src="assets/titles/03-link.svg" width="100%" alt="03 · Systolic-Array GEMM Hardware Accelerator. Click for the detailed view on my portfolio site"></picture></a>
+<a href="https://abhishek--singh.pages.dev/projects/systolic-array-accelerator/"><picture><source media="(max-width: 700px)" srcset="assets/titles/06-link-tall.svg"><img src="assets/titles/06-link.svg" width="100%" alt="06 · Systolic-Array GEMM Hardware Accelerator. Click for the detailed view on my portfolio site"></picture></a>
 
 - **1,000 of 1,000 random matrix multiplies bit-exact** with NumPy in RTL simulation, on an 8×8 int8 array with its own tiling compiler.
 - **1.77× fewer cycles** and utilization 0.44 → 0.78, by double buffering.
 - **Cycle model exact in 16 of 16 runs**, so a design can be judged before the hardware runs.
-- **FPGA and ASIC flows:** 92.89 MHz on Lattice ECP5, 1.05 mm² on SkyWater SKY130 for the array alone. Tool estimates, not built hardware.
+- **FPGA and ASIC flows:** 92.89 MHz on Lattice ECP5, 1.05 mm² on SkyWater SKY130 for the array alone (tool estimates).
 
 <p align="center"><a href="https://abhishek--singh.pages.dev/projects/systolic-array-accelerator/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/media/sysarray-animation-dark.webp"><img src="assets/media/sysarray-animation.webp" width="440" alt="Animation of the 8 by 8 array: weights load from the top, inputs flow in from the left and sums come out at the bottom"></picture></a></p>
 
@@ -85,7 +135,7 @@ Code: [github.com/Fe3w/systolic-array-gemm-accelerator](https://github.com/Fe3w/
 
 <a id="compilers"></a>
 
-<a href="https://abhishek--singh.pages.dev/projects/llvm-loop-analyzer/"><picture><source media="(max-width: 700px)" srcset="assets/titles/04-link-tall.svg"><img src="assets/titles/04-link.svg" width="100%" alt="04 · LLVM 20 Loop Vectorization Analyzer. Click for the detailed view on my portfolio site"></picture></a>
+<a href="https://abhishek--singh.pages.dev/projects/llvm-loop-analyzer/"><picture><source media="(max-width: 700px)" srcset="assets/titles/07-link-tall.svg"><img src="assets/titles/07-link.svg" width="100%" alt="07 · LLVM 20 Loop Vectorization Analyzer. Click for the detailed view on my portfolio site"></picture></a>
 
 - **93.3% agreement with LLVM** (same verdict on 168 of 180 mostly held-out loops, x86-64), from a compiler plugin with 13 rules.
 - **13 of 14 suggested fixes** make LLVM vectorize the loop.
@@ -104,7 +154,7 @@ Code: [github.com/Fe3w/Loop-Vectorization-Analyzer](https://github.com/Fe3w/Loop
 
 <a id="autonomy"></a>
 
-<a href="https://abhishek--singh.pages.dev/projects/vla-pipeline/"><picture><source media="(max-width: 700px)" srcset="assets/titles/05-link-tall.svg"><img src="assets/titles/05-link.svg" width="100%" alt="05 · Vision-Language-Action Robot: Pick-and-Place from Plain English. Click for the detailed view on my portfolio site"></picture></a>
+<a href="https://abhishek--singh.pages.dev/projects/vla-pipeline/"><picture><source media="(max-width: 700px)" srcset="assets/titles/08-link-tall.svg"><img src="assets/titles/08-link.svg" width="100%" alt="08 · Vision-Language-Action Robot: Pick-and-Place from Plain English. Click for the detailed view on my portfolio site"></picture></a>
 
 - **40 s → under 8 s per decision** (timed averages), by distilling leading vision-language models into LoRA fine-tuned local Qwen models.
 - **Plain English to a checked move:** the model picks numbered objects, geometry finds the points, NVIDIA Isaac Sim tests the path.
@@ -123,7 +173,7 @@ Code: [github.com/Fe3w/dobot-vlm-vla-pick-place](https://github.com/Fe3w/dobot-v
 
 <a id="leadership"></a>
 
-<a href="https://abhishek--singh.pages.dev/projects/robocon/"><picture><source media="(max-width: 700px)" srcset="assets/titles/06-link-tall.svg"><img src="assets/titles/06-link.svg" width="100%" alt="06 · Design Lead &amp; Team Co-Head · DD Robocon 2026 National Finals. Click for the detailed view on my portfolio site"></picture></a>
+<a href="https://abhishek--singh.pages.dev/projects/robocon/"><picture><source media="(max-width: 700px)" srcset="assets/titles/09-link-tall.svg"><img src="assets/titles/09-link.svg" width="100%" alt="09 · Design Lead &amp; Team Co-Head · DD Robocon 2026 National Finals. Click for the detailed view on my portfolio site"></picture></a>
 
 - **National Finals at IIT Delhi**, one of 39 institutions, after 90/100 in Stage 1.
 - **Design Lead:** led about 10 designers through 9 major design iterations of two robots (25 kg and 20 kg).
@@ -137,8 +187,8 @@ Code: [github.com/Fe3w/dobot-vlm-vla-pick-place](https://github.com/Fe3w/dobot-v
 <a id="builds"></a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/titles/07-dark.svg">
-  <img src="assets/titles/07-light.svg" width="100%" alt="07 · Robotics Builds: Computer Vision, ROS 2 & CAD">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titles/10-dark.svg">
+  <img src="assets/titles/10-light.svg" width="100%" alt="10 · Robotics Builds: Computer Vision, ROS 2 & CAD">
 </picture>
 
 #### Gesture-Controlled Robotic Hand (Computer Vision)
@@ -181,8 +231,8 @@ https://github.com/user-attachments/assets/fcea9351-c6b0-4003-a7d3-23be096ce114
 <a id="whoami"></a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/titles/08-dark.svg">
-  <img src="assets/titles/08-light.svg" width="100%" alt="08 · About Me">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titles/11-dark.svg">
+  <img src="assets/titles/11-light.svg" width="100%" alt="11 · About Me">
 </picture>
 
 **Software Engineer Intern at TraceLink, Pune**, in Product Development. I build **applied-AI systems**, from **system design** to the **GPU kernels and compilers** that make them fast. B.Tech in Robotics & Automation (Honors in **Embedded Systems**, class of 2027) from Symbiosis Institute of Technology, Pune.
@@ -238,8 +288,8 @@ B.Tech, Robotics & Automation Engineering (Honors: **Embedded Systems**) · CGPA
 <a id="stack"></a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/titles/09-dark.svg">
-  <img src="assets/titles/09-light.svg" width="100%" alt="09 · Skills">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titles/12-dark.svg">
+  <img src="assets/titles/12-light.svg" width="100%" alt="12 · Skills">
 </picture>
 
 | Area | Skills |
@@ -248,7 +298,7 @@ B.Tech, Robotics & Automation Engineering (Honors: **Embedded Systems**) · CGPA
 | **GPU & CPU performance** | GPU architecture · memory hierarchy · Tensor Cores · OpenMP · AVX2 · NVIDIA Nsight · Intel VTune · Roofline analysis |
 | **Compilers** | LLVM · Clang · GCC |
 | **Software engineering** | System design & integration · automated testing & reliability · performance profiling · SQLite |
-| **Applied AI** | Multi-agent system design · AI architecture · model evaluation & grounding · retrieval with citations · local LLMs (Ollama) · Google Cloud integration · Claude Code |
+| **Applied AI** | Autonomous agents · multi-agent system design · human approval & sandboxing · AI architecture · model evaluation & grounding · retrieval with citations · local LLMs (Ollama) · Google Cloud integration · Claude Code · Codex |
 | **Model optimization** | LoRA fine-tuning · knowledge distillation · quantized inference · vision-language model latency **40 s → under 8 s** |
 | **Robotics & simulation** | ROS 2 · Gazebo · NVIDIA Isaac Sim · NVIDIA Isaac Lab · OpenCV |
 | **Embedded** | STM32 (ARM Cortex-M) · ESP32 · RTOS · CAN |
@@ -259,8 +309,8 @@ B.Tech, Robotics & Automation Engineering (Honors: **Embedded Systems**) · CGPA
 <a id="contact"></a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/titles/10-dark.svg">
-  <img src="assets/titles/10-light.svg" width="100%" alt="10 · Contact">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titles/13-dark.svg">
+  <img src="assets/titles/13-light.svg" width="100%" alt="13 · Contact">
 </picture>
 
 <div align="center">
