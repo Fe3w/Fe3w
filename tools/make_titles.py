@@ -86,11 +86,11 @@ def linked(num, text, tall):
         grad = f"<linearGradient id='g' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='{BLACK}'/><stop offset='{a:.3f}' stop-color='{BLACK}'/><stop offset='{b:.3f}' stop-color='{GOLD}'/><stop offset='1' stop-color='{GOLD}'/></linearGradient>"
         words = t(24, th + 50, 23, "Click for the detailed view", BLACK)
     else:
-        grad = f"<linearGradient id='g'><stop offset='0' stop-color='{BLACK}'/><stop offset='.60' stop-color='{BLACK}'/><stop offset='.71' stop-color='{GOLD}'/><stop offset='1' stop-color='{GOLD}'/></linearGradient>"
+        grad = f"<linearGradient id='g'><stop offset='0' stop-color='{BLACK}'/><stop offset='.50' stop-color='{BLACK}'/><stop offset='.74' stop-color='{GOLD}'/><stop offset='1' stop-color='{GOLD}'/></linearGradient>"
         words = t(700, h / 2 - 4, 21, "Click for detailed view", BLACK) + t(700, h / 2 + 22, 17, "on my portfolio site", BLACK, w=500)
     return (f"<svg xmlns='http://www.w3.org/2000/svg' width='{W}' height='{h:g}' viewBox='0 0 {W} {h:g}' role='img'>"
             f"<title>{num} · {escape(text)}. Click for the detailed view on my portfolio site</title><defs>{grad}</defs>"
-            f"<rect x='1' y='1' width='{W - 2}' height='{h - 2:g}' rx='8' fill='url(#g)' stroke='{GOLD}' stroke-width='1.5'/>{body}{words}</svg>\n")
+            f"<rect width='{W}' height='{h:g}' rx='8' fill='url(#g)'/>{body}{words}</svg>\n")
 
 
 out = Path(__file__).resolve().parent.parent / "assets" / "titles"
