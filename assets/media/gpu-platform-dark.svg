@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 742" width="1240" height="742" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
+<title id="t">Test platform: one laptop, every limit measured</title>
+<desc id="d">A CPU with 6 performance cores and 8 efficiency cores (Intel Core i7-13650HX) reads through a shared L3 cache from DDR5 memory at 51.5 GB/s. A GPU with 24 streaming multiprocessors (NVIDIA RTX 4060 Laptop) reads through a 32 MiB L2 cache from 8 GiB of GDDR6 at 234 GB/s. PCIe connects the two memories.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10z" fill="#b6bcc6"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="14" markerHeight="14" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10z" fill="#f3f4f6"/></marker></defs>
+<rect width="1240" height="946" fill="#121315"/>
+<text x="24" y="40" font-size="24" font-weight="700" fill="#f3f4f6">Test platform: one laptop, every limit measured</text>
+<text x="24" y="65" font-size="17" fill="#b6bcc6">Clocks locked. The limits come from calibration kernels, not from data sheets</text>
+<rect x="16" y="84" width="560" height="610" rx="10" fill="#141a24" stroke="#3f638f" stroke-width="1.4"/>
+<text x="30" y="107" font-size="17" font-weight="700" fill="#a5caf8">CPU · Intel Core i7-13650HX</text>
+<rect x="664" y="84" width="560" height="610" rx="10" fill="#131f1a" stroke="#357660" stroke-width="1.4"/>
+<text x="678" y="107" font-size="17" font-weight="700" fill="#8fdfc2">GPU · NVIDIA GeForce RTX 4060 Laptop</text>
+<polyline points="230,440 230,272" fill="none" stroke="#f3f4f6" stroke-width="3" marker-end="url(#m)"/>
+<polyline points="380,440 380,272" fill="none" stroke="#b6bcc6" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="295,586 295,518" fill="none" stroke="#f3f4f6" stroke-width="3" marker-end="url(#m)"/>
+<polyline points="945,320 945,272" fill="none" stroke="#f3f4f6" stroke-width="3" marker-end="url(#m)"/>
+<polyline points="945,452 945,398" fill="none" stroke="#f3f4f6" stroke-width="3" marker-end="url(#m)"/>
+<polyline points="945,586 945,518" fill="none" stroke="#f3f4f6" stroke-width="3" marker-end="url(#m)"/>
+<polyline points="420,633 820,633" fill="none" stroke="#b6bcc6" stroke-width="1.7" marker-end="url(#a)"/>
+<path d="M44 124H298Q306 124 306 132V262Q306 270 298 270H44Q36 270 36 262V132Q36 124 44 124Z" fill="#16263c" stroke="#7db2f5" stroke-width="3"/>
+<text x="50" y="167.24" font-size="22" font-weight="700" fill="#f3f4f6">6 performance cores</text>
+<text x="50" y="189.54" font-size="16.5" fill="#b6bcc6">AVX2, FMA · 2.6 GHz</text>
+<text x="50" y="210.54" font-size="17" fill="#f3f4f6">Peak 496 GFLOP/s</text>
+<path d="M338 134H548Q556 134 556 142V262Q556 270 548 270H338Q330 270 330 262V142Q330 134 338 134Z" fill="#121315" stroke="#8b93a1" stroke-width="1.4"/>
+<text x="344" y="171.52" font-size="19" font-weight="700" fill="#f3f4f6">8 efficiency cores</text>
+<text x="344" y="193.04" font-size="16.5" fill="#b6bcc6">AVX2, FMA · 1.9 GHz</text>
+<text x="344" y="214.04" font-size="17" fill="#f3f4f6">All 14: 738 GFLOP/s</text>
+<path d="M178 440H412Q420 440 420 448V508Q420 516 412 516H178Q170 516 170 508V448Q170 440 178 440Z" fill="#1c1e22" stroke="#8b93a1" stroke-width="1.4"/>
+<text x="184" y="473.26" font-size="20" font-weight="700" fill="#f3f4f6">L3 cache</text>
+<text x="184" y="495.04" font-size="16.5" fill="#b6bcc6">shared by the cores</text>
+<path d="M170 599Q295.0 581 420 599V671Q295.0 683 170 671Z" fill="#1c1e22" stroke="#8b93a1" stroke-width="1.4"/>
+<text x="184" y="632.26" font-size="20" font-weight="700" fill="#f3f4f6">System memory</text>
+<text x="184" y="654.04" font-size="16.5" fill="#b6bcc6">DDR5</text>
+<path d="M696 124H1192Q1200 124 1200 132V262Q1200 270 1192 270H696Q688 270 688 262V132Q688 124 696 124Z" fill="#112b22" stroke="#5fcfa8" stroke-width="3"/>
+<text x="702" y="167.24" font-size="22" font-weight="700" fill="#f3f4f6">24 streaming multiprocessors (SMs)</text>
+<text x="702" y="189.54" font-size="16.5" fill="#b6bcc6">CUDA cores, Tensor Cores · 1500 MHz</text>
+<text x="702" y="210.54" font-size="17" fill="#f3f4f6">Peak 9.22 TFLOP/s in FP32 and TF32, 18.43 in FP16</text>
+<circle cx="1178" cy="126" r="13" fill="#f3f4f6" stroke="#121315" stroke-width="2"/><text x="1178" y="131.5" font-size="16" font-weight="700" fill="#121315" text-anchor="middle">4</text>
+<path d="M828 320H1062Q1070 320 1070 328V388Q1070 396 1062 396H828Q820 396 820 388V328Q820 320 828 320Z" fill="#1c1e22" stroke="#8b93a1" stroke-width="1.4"/>
+<text x="834" y="353.26" font-size="20" font-weight="700" fill="#f3f4f6">Shared memory, L1</text>
+<text x="834" y="375.04" font-size="16.5" fill="#b6bcc6">inside every SM</text>
+<circle cx="1048" cy="322" r="13" fill="#f3f4f6" stroke="#121315" stroke-width="2"/><text x="1048" y="327.5" font-size="16" font-weight="700" fill="#121315" text-anchor="middle">3</text>
+<path d="M828 452H1062Q1070 452 1070 460V508Q1070 516 1062 516H828Q820 516 820 508V460Q820 452 828 452Z" fill="#1c1e22" stroke="#8b93a1" stroke-width="1.4"/>
+<text x="834" y="479.26" font-size="20" font-weight="700" fill="#f3f4f6">L2 cache</text>
+<text x="834" y="501.04" font-size="16.5" fill="#b6bcc6">32 MiB</text>
+<path d="M820 599Q945.0 581 1070 599V671Q945.0 683 820 671Z" fill="#1c1e22" stroke="#8b93a1" stroke-width="1.4"/>
+<text x="834" y="632.26" font-size="20" font-weight="700" fill="#f3f4f6">GPU memory</text>
+<text x="834" y="654.04" font-size="16.5" fill="#b6bcc6">8 GiB GDDR6, 128-bit</text>
+<circle cx="1048" cy="592" r="13" fill="#f3f4f6" stroke="#121315" stroke-width="2"/><text x="1048" y="597.5" font-size="16" font-weight="700" fill="#121315" text-anchor="middle">1</text>
+<rect x="50" y="240" width="16" height="16" rx="2" fill="#7db2f5"/><rect x="72" y="240" width="16" height="16" rx="2" fill="#7db2f5"/><rect x="94" y="240" width="16" height="16" rx="2" fill="#7db2f5"/><rect x="116" y="240" width="16" height="16" rx="2" fill="#7db2f5"/><rect x="138" y="240" width="16" height="16" rx="2" fill="#7db2f5"/><rect x="160" y="240" width="16" height="16" rx="2" fill="#7db2f5"/>
+<rect x="344" y="240" width="16" height="16" rx="2" fill="#7db2f5"/><rect x="366" y="240" width="16" height="16" rx="2" fill="#7db2f5"/><rect x="388" y="240" width="16" height="16" rx="2" fill="#7db2f5"/><rect x="410" y="240" width="16" height="16" rx="2" fill="#7db2f5"/><rect x="432" y="240" width="16" height="16" rx="2" fill="#7db2f5"/><rect x="454" y="240" width="16" height="16" rx="2" fill="#7db2f5"/><rect x="476" y="240" width="16" height="16" rx="2" fill="#7db2f5"/><rect x="498" y="240" width="16" height="16" rx="2" fill="#7db2f5"/>
+<rect x="702" y="240" width="14" height="14" rx="2" fill="#5fcfa8"/><rect x="722" y="240" width="14" height="14" rx="2" fill="#5fcfa8"/><rect x="742" y="240" width="14" height="14" rx="2" fill="#5fcfa8"/><rect x="762" y="240" width="14" height="14" rx="2" fill="#5fcfa8"/><rect x="782" y="240" width="14" height="14" rx="2" fill="#5fcfa8"/><rect x="802" y="240" width="14" height="14" rx="2" fill="#5fcfa8"/><rect x="822" y="240" width="14" height="14" rx="2" fill="#5fcfa8"/><rect x="842" y="240" width="14" height="14" rx="2" fill="#5fcfa8"/><rect x="862" y="240" width="14" height="14" rx="2" fill="#5fcfa8"/><rect x="882" y="240" width="14" height="14" rx="2" fill="#5fcfa8"/><rect x="902" y="240" width="14" height="14" rx="2" fill="#5fcfa8"/><rect x="922" y="240" width="14" height="14" rx="2" fill="#5fcfa8"/><rect x="942" y="240" width="14" height="14" rx="2" fill="#5fcfa8"/><rect x="962" y="240" width="14" height="14" rx="2" fill="#5fcfa8"/><rect x="982" y="240" width="14" height="14" rx="2" fill="#5fcfa8"/><rect x="1002" y="240" width="14" height="14" rx="2" fill="#5fcfa8"/><rect x="1022" y="240" width="14" height="14" rx="2" fill="#5fcfa8"/><rect x="1042" y="240" width="14" height="14" rx="2" fill="#5fcfa8"/><rect x="1062" y="240" width="14" height="14" rx="2" fill="#5fcfa8"/><rect x="1082" y="240" width="14" height="14" rx="2" fill="#5fcfa8"/><rect x="1102" y="240" width="14" height="14" rx="2" fill="#5fcfa8"/><rect x="1122" y="240" width="14" height="14" rx="2" fill="#5fcfa8"/><rect x="1142" y="240" width="14" height="14" rx="2" fill="#5fcfa8"/><rect x="1162" y="240" width="14" height="14" rx="2" fill="#5fcfa8"/>
+<circle cx="648" cy="651" r="13" fill="#f3f4f6"/><text x="648" y="656.5" font-size="16" font-weight="700" fill="#121315" text-anchor="middle">2</text>
+<text x="243" y="360" font-size="17" font-weight="700" fill="#f3f4f6">data</text>
+<text x="393" y="360" font-size="17" font-weight="700" fill="#f3f4f6">data</text>
+<text x="308" y="552" font-size="17" font-weight="700" fill="#f3f4f6">51.5 GB/s</text>
+<text x="308" y="572" font-size="16" fill="#b6bcc6">measured</text>
+<text x="958" y="300" font-size="17" font-weight="700" fill="#f3f4f6">data</text>
+<text x="958" y="430" font-size="17" font-weight="700" fill="#f3f4f6">data</text>
+<text x="958" y="552" font-size="17" font-weight="700" fill="#f3f4f6">234 GB/s</text>
+<text x="958" y="572" font-size="16" fill="#b6bcc6">measured</text>
+<text x="620" y="612" font-size="17" font-weight="700" fill="#f3f4f6" text-anchor="middle">inputs</text>
+<text x="606" y="656" font-size="16" fill="#b6bcc6" text-anchor="middle">PCIe</text>
+<rect x="24" y="712" width="26" height="18" rx="3" fill="#112b22" stroke="#5fcfa8" stroke-width="3"/>
+<text x="58" y="726" font-size="16.5" fill="#b6bcc6">Coloured border: core component</text>
+<path d="M330.73429687500004 716Q343.73429687500004 708 356.73429687500004 716V727Q343.73429687500004 733 330.73429687500004 727Z" fill="#1c1e22" stroke="#8b93a1" stroke-width="1.4"/>
+<text x="364.734" y="726" font-size="16.5" fill="#b6bcc6">Store</text>
+<circle cx="443.17316406250006" cy="721" r="11" fill="#f3f4f6"/><text x="443.173" y="726" font-size="14" font-weight="700" fill="#121315" text-anchor="middle">1</text>
+<text x="464.173" y="726" font-size="16.5" fill="#b6bcc6">Scaling bottleneck, see website</text>
+<path d="M751.601484375 721H777.601484375" stroke="#f3f4f6" stroke-width="3"/>
+<text x="785.601" y="726" font-size="16.5" fill="#b6bcc6">Thick line: main path</text>
+<rect x="967.92453125" y="714" width="14" height="14" rx="2" fill="#5fcfa8"/>
+<text x="996.925" y="726" font-size="16.5" fill="#b6bcc6">One square: one core or SM</text>
+
+
+
+
+
+
+
+
+
+
+
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"><title>GPU attention, milliseconds per call: 51.9 naive, 12.9 with tiling, 13.8 with fusion alone, 4.795 with register tiling, 1.8 with TF32 Tensor Cores, 1.051 with FP16 Tensor Cores. 49.4 times faster end to end.</title>
+<rect width="1280" height="720" fill="#121315"/>
+<text x="40" y="62" font-size="40" font-weight="700" fill="#f3f4f6" text-anchor="start">GPU attention: 51.9 ms to 1.051 ms per call</text>
+<text x="40" y="104" font-size="26" fill="#b6bcc6" text-anchor="start">Milliseconds per call, log scale · N = 2048 · GPU clock locked at 1500 MHz</text>
+<rect x="64" y="260.0" width="132" height="340.0" rx="4" fill="#7db2f5"/>
+<text x="130" y="246" font-size="32" font-weight="700" fill="#f3f4f6" text-anchor="middle">51.9 ms</text>
+<text x="130" y="642" font-size="28" font-weight="700" fill="#f3f4f6" text-anchor="middle">Naive</text>
+<rect x="268" y="366.1" width="132" height="233.9" rx="4" fill="#ff9b63"/>
+<text x="334" y="352.12" font-size="32" font-weight="700" fill="#f3f4f6" text-anchor="middle">12.9 ms</text>
+<text x="334" y="642" font-size="28" font-weight="700" fill="#f3f4f6" text-anchor="middle">Tiling</text>
+<rect x="472" y="361.0" width="132" height="239.0" rx="4" fill="#ff7b6e"/>
+<text x="538" y="346.979" font-size="32" font-weight="700" fill="#f3f4f6" text-anchor="middle">13.8 ms</text>
+<text x="538" y="642" font-size="28" font-weight="700" fill="#f3f4f6" text-anchor="middle">Fusion</text>
+<text x="538" y="676" font-size="28" fill="#b6bcc6" text-anchor="middle">alone</text>
+<rect x="676" y="441.6" width="132" height="158.4" rx="4" fill="#ff9b63"/>
+<text x="742" y="427.562" font-size="32" font-weight="700" fill="#f3f4f6" text-anchor="middle">4.795 ms</text>
+<text x="742" y="642" font-size="28" font-weight="700" fill="#f3f4f6" text-anchor="middle">Register</text>
+<text x="742" y="676" font-size="28" fill="#b6bcc6" text-anchor="middle">tiling</text>
+<rect x="880" y="516.3" width="132" height="83.7" rx="4" fill="#4fd1b0"/>
+<text x="946" y="502.252" font-size="32" font-weight="700" fill="#f3f4f6" text-anchor="middle">1.8 ms</text>
+<text x="946" y="642" font-size="28" font-weight="700" fill="#f3f4f6" text-anchor="middle">TF32</text>
+<text x="946" y="676" font-size="28" fill="#b6bcc6" text-anchor="middle">Tensor Cores</text>
+<rect x="1084" y="557.3" width="132" height="42.7" rx="4" fill="#4fd1b0"/>
+<text x="1150" y="543.268" font-size="32" font-weight="700" fill="#f3f4f6" text-anchor="middle">1.051 ms</text>
+<text x="1150" y="642" font-size="28" font-weight="700" fill="#f3f4f6" text-anchor="middle">FP16</text>
+<text x="1150" y="676" font-size="28" fill="#b6bcc6" text-anchor="middle">Tensor Cores</text>
+<text x="334" y="312.12" font-size="32" font-weight="700" fill="#4fd1b0" text-anchor="middle">4.0×</text>
+<text x="538" y="306.979" font-size="32" font-weight="700" fill="#ff7b6e" text-anchor="middle">0.94×</text>
+<text x="742" y="387.562" font-size="32" font-weight="700" fill="#4fd1b0" text-anchor="middle">2.88×</text>
+<text x="946" y="462.252" font-size="32" font-weight="700" fill="#4fd1b0" text-anchor="middle">2.7×</text>
+<text x="1150" y="503.268" font-size="32" font-weight="700" fill="#4fd1b0" text-anchor="middle">1.7×</text>
+<path d="M30 600H1250" stroke="#4a505a" stroke-width="2"/>
+<text x="1240" y="212" font-size="56" font-weight="700" fill="#4fd1b0" text-anchor="end">49.4× faster</text>
+<text x="1240" y="254" font-size="26" fill="#b6bcc6" text-anchor="end">end to end, measured</text>
+</svg>

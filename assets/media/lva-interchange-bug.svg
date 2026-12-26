@@ -1,7 +1,7 @@
 <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 960 443' width='960' height='443' role='img'>
-<title>LLVM 20.1.2 loop-interchange bug, fixed in LLVM 21</title><desc>A loop nest whose arrays overlap; checksum after loop-interchange per LLVM release.</desc>
+<title>LLVM 20.1.2 loop-interchange bug, gone in LLVM 21.1.8</title><desc>A loop nest whose arrays overlap; checksum after loop-interchange per LLVM release.</desc>
 <rect x='0.5' y='0.5' width='959' height='442' rx='10' fill='#fcfcfb' stroke='#e3e3e1'/>
-<text x='28.0' y='48.0' font-size='18' text-anchor='start' font-weight='600' fill='#0b0b0b' font-family='system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif'>LLVM 20.1.2 loop-interchange bug, fixed in LLVM 21</text>
+<text x='28.0' y='48.0' font-size='18' text-anchor='start' font-weight='600' fill='#0b0b0b' font-family='system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif'>LLVM 20.1.2 loop-interchange bug, gone in LLVM 21.1.8</text>
 <text x='28.0' y='72.0' font-size='12' text-anchor='start' font-weight='400' fill='#52514e' font-family='system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif'>The same loop nest, run through loop-interchange in each LLVM release.</text>
 <rect x='28.0' y='92.0' width='444.0' height='164' rx='8' fill='#ffffff' stroke='#e3e3e1'/>
 <text x='44.0' y='118.0' font-size='13' text-anchor='start' font-weight='600' fill='#0b0b0b' font-family='system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif'>The loop</text>

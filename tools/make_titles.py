@@ -8,7 +8,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 TITLES = [
-    ("01", "AI Research Agent & Voice-Activated Notes"),
+    ("01", "Personal Assistant & Journal: Voice-First AI Workspace with a Research Agent Team"),
     ("02", "GPU & CPU Performance Optimization for AI Workloads"),
     ("03", "Systolic-Array GEMM Hardware Accelerator"),
     ("04", "LLVM 20 Loop Vectorization Analyzer"),
