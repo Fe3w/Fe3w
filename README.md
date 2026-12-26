@@ -36,7 +36,7 @@
 
 <a id="voice-notes"></a>
 
-<a href="https://abhishek--singh.pages.dev/projects/ai-research-agent/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/titles/01-link-tall-dark.svg"><source media="(max-width: 700px)" srcset="assets/titles/01-link-tall-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/titles/01-link-dark.svg"><img src="assets/titles/01-link-light.svg" width="100%" alt="01 · Personal Assistant &amp; Journal: Voice-First AI Workspace with a Research Agent Team. Click for the detailed view on my portfolio site"></picture></a>
+<a href="https://abhishek--singh.pages.dev/projects/ai-research-agent/"><picture><source media="(max-width: 700px)" srcset="assets/titles/01-link-tall.svg"><img src="assets/titles/01-link.svg" width="100%" alt="01 · Personal Assistant &amp; Journal: Voice-First AI Workspace with a Research Agent Team. Click for the detailed view on my portfolio site"></picture></a>
 
 Turns speech into structured notes and cited research reports, with AI models that run on the user's own laptop.
 
@@ -51,7 +51,7 @@ Turns speech into structured notes and cited research reports, with AI models th
 
 <a id="performance"></a>
 
-<a href="https://abhishek--singh.pages.dev/projects/gpu-cpu-performance/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/titles/02-link-tall-dark.svg"><source media="(max-width: 700px)" srcset="assets/titles/02-link-tall-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/titles/02-link-dark.svg"><img src="assets/titles/02-link-light.svg" width="100%" alt="02 · GPU &amp; CPU Performance Optimization for AI Workloads. Click for the detailed view on my portfolio site"></picture></a>
+<a href="https://abhishek--singh.pages.dev/projects/gpu-cpu-performance/"><picture><source media="(max-width: 700px)" srcset="assets/titles/02-link-tall.svg"><img src="assets/titles/02-link.svg" width="100%" alt="02 · GPU &amp; CPU Performance Optimization for AI Workloads. Click for the detailed view on my portfolio site"></picture></a>
 
 - **49.4× faster GPU attention** (51.9 → 1.051 ms) than a naive CUDA kernel, by removing one measured bottleneck at a time.
 - **137× faster CPU matrix multiply** than one thread at `-O0` (113× over `-O2`), mostly from blocking and threads (31.4×).
@@ -66,19 +66,18 @@ Code: [github.com/Fe3w/GPU-CPU-Performance-Profiling_and-Optimization](https://g
 
 <a id="accelerator"></a>
 
-<a href="https://abhishek--singh.pages.dev/projects/systolic-array-accelerator/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/titles/03-link-tall-dark.svg"><source media="(max-width: 700px)" srcset="assets/titles/03-link-tall-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/titles/03-link-dark.svg"><img src="assets/titles/03-link-light.svg" width="100%" alt="03 · Systolic-Array GEMM Hardware Accelerator. Click for the detailed view on my portfolio site"></picture></a>
+<a href="https://abhishek--singh.pages.dev/projects/systolic-array-accelerator/"><picture><source media="(max-width: 700px)" srcset="assets/titles/03-link-tall.svg"><img src="assets/titles/03-link.svg" width="100%" alt="03 · Systolic-Array GEMM Hardware Accelerator. Click for the detailed view on my portfolio site"></picture></a>
 
 - **1,000 of 1,000 random matrix multiplies bit-exact** with NumPy in RTL simulation, on an 8×8 int8 array with its own tiling compiler.
 - **1.77× fewer cycles** and utilization 0.44 → 0.78, by double buffering.
 - **Cycle model exact in 16 of 16 runs**, so a design can be judged before the hardware runs.
 - **FPGA and ASIC flows:** 92.89 MHz on Lattice ECP5, 1.05 mm² on SkyWater SKY130 for the array alone. Tool estimates, not built hardware.
 
-<a href="https://abhishek--singh.pages.dev/projects/systolic-array-accelerator/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/media/sysarray-architecture-dark.svg"><source media="(max-width: 700px)" srcset="assets/media/sysarray-architecture.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/media/sysarray-architecture-dark.svg"><img src="assets/media/sysarray-architecture.svg" width="100%" alt="Accelerator architecture: tiling compiler, controller, DMA, buffers, 8 by 8 array and accumulator"></picture></a>
-
 <p align="center"><a href="https://abhishek--singh.pages.dev/projects/systolic-array-accelerator/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/media/sysarray-animation-dark.webp"><img src="assets/media/sysarray-animation.webp" width="440" alt="Animation of the 8 by 8 array: weights load from the top, inputs flow in from the left and sums come out at the bottom"></picture></a></p>
 
 <p align="center"><sub><b>The array at work:</b> weights stay in place, inputs flow right, sums flow down</sub></p>
 
+<a href="https://abhishek--singh.pages.dev/projects/systolic-array-accelerator/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/media/sysarray-architecture-dark.svg"><source media="(max-width: 700px)" srcset="assets/media/sysarray-architecture.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/media/sysarray-architecture-dark.svg"><img src="assets/media/sysarray-architecture.svg" width="100%" alt="Accelerator architecture: tiling compiler, controller, DMA, buffers, 8 by 8 array and accumulator"></picture></a>
 
 Code: [github.com/Fe3w/systolic-array-gemm-accelerator](https://github.com/Fe3w/systolic-array-gemm-accelerator)
 
@@ -86,19 +85,18 @@ Code: [github.com/Fe3w/systolic-array-gemm-accelerator](https://github.com/Fe3w/
 
 <a id="compilers"></a>
 
-<a href="https://abhishek--singh.pages.dev/projects/llvm-loop-analyzer/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/titles/04-link-tall-dark.svg"><source media="(max-width: 700px)" srcset="assets/titles/04-link-tall-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/titles/04-link-dark.svg"><img src="assets/titles/04-link-light.svg" width="100%" alt="04 · LLVM 20 Loop Vectorization Analyzer. Click for the detailed view on my portfolio site"></picture></a>
+<a href="https://abhishek--singh.pages.dev/projects/llvm-loop-analyzer/"><picture><source media="(max-width: 700px)" srcset="assets/titles/04-link-tall.svg"><img src="assets/titles/04-link.svg" width="100%" alt="04 · LLVM 20 Loop Vectorization Analyzer. Click for the detailed view on my portfolio site"></picture></a>
 
 - **93.3% agreement with LLVM** (same verdict on 168 of 180 mostly held-out loops, x86-64), from a compiler plugin with 13 rules.
 - **13 of 14 suggested fixes** make LLVM vectorize the loop.
 - **2.29× faster cholesky** at the same flags (`-O3 -ffast-math`), by an automatic repair pass.
 - **Found and reproduced a wrong-result bug in LLVM 20.1.2.** LLVM 21.1.8 no longer has it.
 
-<a href="https://abhishek--singh.pages.dev/projects/llvm-loop-analyzer/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/media/lva-pipeline-dark.svg"><source media="(max-width: 700px)" srcset="assets/media/lva-pipeline.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/media/lva-pipeline-dark.svg"><img src="assets/media/lva-pipeline.svg" width="100%" alt="How the analyzer works inside clang: rules, diagnosis, repair pass and comparison with LLVM"></picture></a>
-
 <a href="https://abhishek--singh.pages.dev/projects/llvm-loop-analyzer/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/media/lva-animation-dark.webp"><img src="assets/media/lva-animation.webp" width="100%" alt="Animation of a loop before and after the suggested change: one value per step, then several values per step"></picture></a>
 
 <p align="center"><sub><b>A loop before and after the suggested change.</b> Steps, not a speed measurement</sub></p>
 
+<a href="https://abhishek--singh.pages.dev/projects/llvm-loop-analyzer/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/media/lva-pipeline-dark.svg"><source media="(max-width: 700px)" srcset="assets/media/lva-pipeline.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/media/lva-pipeline-dark.svg"><img src="assets/media/lva-pipeline.svg" width="100%" alt="How the analyzer works inside clang: rules, diagnosis, repair pass and comparison with LLVM"></picture></a>
 
 Code: [github.com/Fe3w/Loop-Vectorization-Analyzer](https://github.com/Fe3w/Loop-Vectorization-Analyzer)
 
@@ -106,7 +104,7 @@ Code: [github.com/Fe3w/Loop-Vectorization-Analyzer](https://github.com/Fe3w/Loop
 
 <a id="autonomy"></a>
 
-<a href="https://abhishek--singh.pages.dev/projects/vla-pipeline/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/titles/05-link-tall-dark.svg"><source media="(max-width: 700px)" srcset="assets/titles/05-link-tall-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/titles/05-link-dark.svg"><img src="assets/titles/05-link-light.svg" width="100%" alt="05 · Vision-Language-Action Robot: Pick-and-Place from Plain English. Click for the detailed view on my portfolio site"></picture></a>
+<a href="https://abhishek--singh.pages.dev/projects/vla-pipeline/"><picture><source media="(max-width: 700px)" srcset="assets/titles/05-link-tall.svg"><img src="assets/titles/05-link.svg" width="100%" alt="05 · Vision-Language-Action Robot: Pick-and-Place from Plain English. Click for the detailed view on my portfolio site"></picture></a>
 
 - **40 s → under 8 s per decision** (timed averages), by distilling leading vision-language models into LoRA fine-tuned local Qwen models.
 - **Plain English to a checked move:** the model picks numbered objects, geometry finds the points, NVIDIA Isaac Sim tests the path.
@@ -125,7 +123,7 @@ Code: [github.com/Fe3w/dobot-vlm-vla-pick-place](https://github.com/Fe3w/dobot-v
 
 <a id="leadership"></a>
 
-<a href="https://abhishek--singh.pages.dev/projects/robocon/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/titles/06-link-tall-dark.svg"><source media="(max-width: 700px)" srcset="assets/titles/06-link-tall-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/titles/06-link-dark.svg"><img src="assets/titles/06-link-light.svg" width="100%" alt="06 · Design Lead &amp; Team Co-Head · DD Robocon 2026 National Finals. Click for the detailed view on my portfolio site"></picture></a>
+<a href="https://abhishek--singh.pages.dev/projects/robocon/"><picture><source media="(max-width: 700px)" srcset="assets/titles/06-link-tall.svg"><img src="assets/titles/06-link.svg" width="100%" alt="06 · Design Lead &amp; Team Co-Head · DD Robocon 2026 National Finals. Click for the detailed view on my portfolio site"></picture></a>
 
 - **National Finals at IIT Delhi**, one of 39 institutions, after 90/100 in Stage 1.
 - **Design Lead:** led about 10 designers through 9 major design iterations of two robots (25 kg and 20 kg).
