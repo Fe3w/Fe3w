@@ -22,12 +22,12 @@
 
 **Each title opens the detailed project page on my portfolio site.**
 
-### 01 · [Personal Assistant & Journal: Voice-First AI Workspace with a Research Agent Team ↗](https://abhishek--singh.pages.dev/projects/ai-research-agent/)<br><sub>Multi-agent orchestration · Python · Kotlin (Android) · FastAPI · SQLite · Whisper · Gemma 4 (Ollama) · AES-256-GCM</sub>
-### 02 · [GPU & CPU Performance Optimization for AI Workloads ↗](https://abhishek--singh.pages.dev/projects/gpu-cpu-performance/)<br><sub>CUDA · Tensor Cores · C++ · OpenMP · AVX2 · NVIDIA Nsight · Intel VTune · Roofline</sub>
-### 03 · [Systolic-Array GEMM Hardware Accelerator ↗](https://abhishek--singh.pages.dev/projects/systolic-array-accelerator/)<br><sub>SystemVerilog · Python tiling compiler · cocotb · Verilator · Yosys · OpenROAD</sub>
-### 04 · [LLVM 20 Loop Vectorization Analyzer ↗](https://abhishek--singh.pages.dev/projects/llvm-loop-analyzer/)<br><sub>C++ · LLVM 20 compiler plugin · static analysis · lit · FileCheck</sub>
-### 05 · [Vision-Language-Action Robot: Pick-and-Place from Plain English ↗](https://abhishek--singh.pages.dev/projects/vla-pipeline/)<br><sub>Python · NVIDIA Isaac Sim · vision-language models · LoRA · OpenCV · Dobot Magician</sub>
-### 06 · [Design Lead & Team Co-Head · DD Robocon 2026 National Finals ↗](https://abhishek--singh.pages.dev/projects/robocon/)<br><sub>Leadership · CAD · mechanism design · fabrication · robot integration · Jan to Jun 2026</sub>
+### 01 · [Personal Assistant & Journal: Voice-First AI Workspace with a Research Agent Team](https://abhishek--singh.pages.dev/projects/ai-research-agent/)<br><sub>Multi-agent orchestration · Python · Kotlin (Android) · FastAPI · SQLite · Whisper · Gemma 4 (Ollama) · AES-256-GCM</sub>
+### 02 · [GPU & CPU Performance Optimization for AI Workloads](https://abhishek--singh.pages.dev/projects/gpu-cpu-performance/)<br><sub>CUDA · Tensor Cores · C++ · OpenMP · AVX2 · NVIDIA Nsight · Intel VTune · Roofline</sub>
+### 03 · [Systolic-Array GEMM Hardware Accelerator](https://abhishek--singh.pages.dev/projects/systolic-array-accelerator/)<br><sub>SystemVerilog · Python tiling compiler · cocotb · Verilator · Yosys · OpenROAD</sub>
+### 04 · [LLVM 20 Loop Vectorization Analyzer](https://abhishek--singh.pages.dev/projects/llvm-loop-analyzer/)<br><sub>C++ · LLVM 20 compiler plugin · static analysis · lit · FileCheck</sub>
+### 05 · [Vision-Language-Action Robot: Pick-and-Place from Plain English](https://abhishek--singh.pages.dev/projects/vla-pipeline/)<br><sub>Python · NVIDIA Isaac Sim · vision-language models · LoRA · OpenCV · Dobot Magician</sub>
+### 06 · [Design Lead & Team Co-Head · DD Robocon 2026 National Finals](https://abhishek--singh.pages.dev/projects/robocon/)<br><sub>Leadership · CAD · mechanism design · fabrication · robot integration · Jan to Jun 2026</sub>
 ### 07 · [Robotics Builds: Computer Vision, ROS 2 & CAD](#builds)<br><sub>OpenCV · ROS 2 · Gazebo · CAD design (SolidWorks) · ESP32 · MQTT</sub>
 
 ### [About Me](#whoami) · [Skills](#stack) · [Contact](#contact)
@@ -75,6 +75,11 @@ Code: [github.com/Fe3w/GPU-CPU-Performance-Profiling_and-Optimization](https://g
 
 <a href="https://abhishek--singh.pages.dev/projects/systolic-array-accelerator/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/media/sysarray-architecture-dark.svg"><source media="(max-width: 700px)" srcset="assets/media/sysarray-architecture.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/media/sysarray-architecture-dark.svg"><img src="assets/media/sysarray-architecture.svg" width="100%" alt="Accelerator architecture: tiling compiler, controller, DMA, buffers, 8 by 8 array and accumulator"></picture></a>
 
+<p align="center"><a href="https://abhishek--singh.pages.dev/projects/systolic-array-accelerator/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/media/sysarray-animation-dark.webp"><img src="assets/media/sysarray-animation.webp" width="440" alt="Animation of the 8 by 8 array: weights load from the top, inputs flow in from the left and sums come out at the bottom"></picture></a></p>
+
+<p align="center"><sub><b>The array at work:</b> weights stay in place, inputs flow right, sums flow down</sub></p>
+
+
 Code: [github.com/Fe3w/systolic-array-gemm-accelerator](https://github.com/Fe3w/systolic-array-gemm-accelerator)
 
 ---
@@ -90,6 +95,11 @@ Code: [github.com/Fe3w/systolic-array-gemm-accelerator](https://github.com/Fe3w/
 
 <a href="https://abhishek--singh.pages.dev/projects/llvm-loop-analyzer/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/media/lva-pipeline-dark.svg"><source media="(max-width: 700px)" srcset="assets/media/lva-pipeline.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/media/lva-pipeline-dark.svg"><img src="assets/media/lva-pipeline.svg" width="100%" alt="How the analyzer works inside clang: rules, diagnosis, repair pass and comparison with LLVM"></picture></a>
 
+<a href="https://abhishek--singh.pages.dev/projects/llvm-loop-analyzer/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/media/lva-animation-dark.webp"><img src="assets/media/lva-animation.webp" width="100%" alt="Animation of a loop before and after the suggested change: one value per step, then several values per step"></picture></a>
+
+<p align="center"><sub><b>A loop before and after the suggested change.</b> Steps, not a speed measurement</sub></p>
+
+
 Code: [github.com/Fe3w/Loop-Vectorization-Analyzer](https://github.com/Fe3w/Loop-Vectorization-Analyzer)
 
 ---
@@ -102,6 +112,10 @@ Code: [github.com/Fe3w/Loop-Vectorization-Analyzer](https://github.com/Fe3w/Loop
 - **Plain English to a checked move:** the model picks numbered objects, geometry finds the points, NVIDIA Isaac Sim tests the path.
 - **Up to 4 models vote** when the wording is unclear. Two must agree before the arm acts.
 - **Results are from simulation.** The driver, camera calibration and live detection for a real Dobot were tested on the bench.
+
+<p align="center"><video src="https://github.com/user-attachments/assets/72f1b7c5-dcc6-4cdb-b394-a746c9420f2f" width="760" controls muted></video></p>
+
+<p align="center"><sub><b>Simulation in NVIDIA Isaac Sim:</b> "pick up the green cube and place it next to the cylinder"</sub></p>
 
 <a href="https://abhishek--singh.pages.dev/projects/vla-pipeline/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/media/vla-architecture-dark.svg"><source media="(max-width: 700px)" srcset="assets/media/vla-architecture.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/media/vla-architecture-dark.svg"><img src="assets/media/vla-architecture.svg" width="100%" alt="Architecture: the model decides what to pick, geometry and simulation check the move, then the path goes to the arm's interface"></picture></a>
 
@@ -257,7 +271,7 @@ B.Tech, Robotics & Automation Engineering (Honors: **Embedded Systems**) · CGPA
 
 **Email:** abhishekp135531@gmail.com
 
-<h1 align="center"><a href="https://abhishek--singh.pages.dev">Portfolio site ↗</a> &nbsp;·&nbsp; <a href="https://cal.com/abhishek-singh-w06otz/15-min-intro-call">Schedule a Google Meet ↗</a></h1>
+<h1 align="center"><a href="https://abhishek--singh.pages.dev">Portfolio site</a> &nbsp;·&nbsp; <a href="https://cal.com/abhishek-singh-w06otz/15-min-intro-call">Schedule a Google Meet</a></h1>
 
 [Email](mailto:abhishekp135531@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abhishek-singh-a2003b287/) · [GitHub](https://github.com/Fe3w) · [LeetCode](https://leetcode.com/u/Abhishek_P_S_/) · [X](https://x.com/Fe3ws_)
 
