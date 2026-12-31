@@ -15,12 +15,13 @@ TITLES = [
     ("05", "GPU & CPU Performance Optimization for AI Workloads"),
     ("06", "Systolic-Array GEMM Hardware Accelerator"),
     ("07", "LLVM 20 Loop Vectorization Analyzer"),
-    ("08", "Vision-Language-Action Robot: Pick-and-Place from Plain English"),
-    ("09", "Design Lead & Team Co-Head · DD Robocon 2026 National Finals"),
-    ("10", "Robotics Builds: Computer Vision, ROS 2 & CAD"),
-    ("11", "About Me"),
-    ("12", "Skills"),
-    ("13", "Contact"),
+    ("08", "Supply Chain Event Graph: Item Trace, Batch Recall and Error Detection"),
+    ("09", "Vision-Language-Action Robot: Pick-and-Place from Plain English"),
+    ("10", "Design Lead & Team Co-Head · DD Robocon 2026 National Finals"),
+    ("11", "Robotics Builds: Computer Vision, ROS\u00a02 & CAD"),
+    ("12", "About Me"),
+    ("13", "Skills"),
+    ("14", "Contact"),
 ]
 FONT = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
 MONO = "'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace"
@@ -58,7 +59,8 @@ def svg(num, text, bar, fg, dim):
             f"{body}</svg>\n")
 
 
-LINKED = {f"{n:02d}" for n in range(1, 10)}  # these bars open the project's page on the website
+LINKED = {f"{n:02d}" for n in range(1, 11)}  # these bars open the project's page on the website
+PROJECTS = LINKED | {"11"}  # every project has a black block and a gold block
 BLACK, GOLD = "#0b0b0c", "#d4af37"
 
 
@@ -75,33 +77,34 @@ def fit(text, size, width):
 
 
 def linked(num, text, tall):
-    """Black on the left, shifting to gold on the right third, where the words say what a click opens. No arrow."""
+    """A black block with the title and a gold block with what follows. Straight edges, no fade."""
     W, size = (480, 27) if tall else (960, 24)
     lines = fit(text, size, W - 96 if tall else 530)
     step, top = size + 9, 44
     th = top + step * (len(lines) - 1) + 28
-    h = th + 72 if tall else max(96, th)
+    h = th + 60 if tall else max(96, th)
     first = top if tall else (h - step * (len(lines) - 1)) / 2 + size * 0.36
     t = lambda x, y, n, words, fill, f=FONT, w=700: f"<text x='{x}' y='{y:g}' font-family=\"{f}\" font-size='{n}' font-weight='{w}' fill='{fill}'>{escape(words)}</text>"
     body = t(24, first, 20, num, GOLD, MONO) + "".join(t(68, first + step * i, size, l, "#ffffff") for i, l in enumerate(lines))
+    opens = num in LINKED
     if tall:
-        a, b = (th - 14) / h, (th + 14) / h
-        grad = f"<linearGradient id='g' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='{BLACK}'/><stop offset='{a:.3f}' stop-color='{BLACK}'/><stop offset='{b:.3f}' stop-color='{GOLD}'/><stop offset='1' stop-color='{GOLD}'/></linearGradient>"
-        words = t(24, th + 51, 27, "Click for the detailed view", "#000000")
+        gold = f"<rect y='{th:g}' width='{W}' height='{h - th:g}' fill='{GOLD}'/>"
+        words = t(24, th + 40, 27, "Click for the detailed view" if opens else "Videos and code below", "#000000")
     else:
-        grad = f"<linearGradient id='g'><stop offset='0' stop-color='{BLACK}'/><stop offset='.48' stop-color='{BLACK}'/><stop offset='.70' stop-color='{GOLD}'/><stop offset='1' stop-color='{GOLD}'/></linearGradient>"
-        words = t(682, h / 2 - 5, 23, "Click for detailed view", "#000000") + t(682, h / 2 + 24, 21, "on my portfolio site", "#000000")
+        gold = f"<rect x='648' width='{W - 648}' height='{h:g}' fill='{GOLD}'/>"
+        words = (t(674, h / 2 - 5, 23, "Click for detailed view", "#000000") + t(674, h / 2 + 24, 21, "on my portfolio site", "#000000")) if opens \
+            else t(674, h / 2 + 8, 23, "Videos and code below", "#000000")
+    title = f"{num} · {escape(text)}" + (". Click for the detailed view on my portfolio site" if opens else "")
     return (f"<svg xmlns='http://www.w3.org/2000/svg' width='{W}' height='{h:g}' viewBox='0 0 {W} {h:g}' role='img'>"
-            f"<title>{num} · {escape(text)}. Click for the detailed view on my portfolio site</title><defs>{grad}</defs>"
-            f"<rect width='{W}' height='{h:g}' rx='8' fill='url(#g)'/>{body}{words}</svg>\n")
+            f"<title>{title}</title><rect width='{W}' height='{h:g}' fill='{BLACK}'/>{gold}{body}{words}</svg>\n")
 
 
 out = Path(__file__).resolve().parent.parent / "assets" / "titles"
 out.mkdir(parents=True, exist_ok=True)
 for num, text in TITLES:
-    if num in LINKED:  # the same bar in light and dark mode
-        (out / f"{num}-link.svg").write_text(linked(num, text, False))
-        (out / f"{num}-link-tall.svg").write_text(linked(num, text, True))
+    if num in PROJECTS:  # the same bar in light and dark mode
+        (out / f"{num}-block.svg").write_text(linked(num, text, False))
+        (out / f"{num}-block-tall.svg").write_text(linked(num, text, True))
     else:
         for theme, colors in THEMES.items():
             (out / f"{num}-{theme}.svg").write_text(svg(num, text, *colors))
