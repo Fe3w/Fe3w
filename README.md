@@ -18,28 +18,32 @@
   </picture>
 </a>
 
-## Work & Experience
+# Work & Experience
 
 **Each title opens the detailed project page on my portfolio site.**
 
-**Autonomous Agent Platform with a Secure Control Plane:** four connected AI applications
+## Autonomous Agent Platform with a Secure Control Plane: four connected AI applications
 
 ### 01 · [Master Control: Secure Control Plane for Autonomous Agents](https://abhishek--singh.pages.dev/projects/master-control/)<br><sub>Agent orchestration · Python · FastAPI · Kotlin (Android) · signed approvals · Tailscale</sub>
 ### 02 · [Personal Assistant & Journal: Voice-First Workspace with a Multi-Agent Research Team](https://abhishek--singh.pages.dev/projects/ai-research-agent/)<br><sub>Multi-agent orchestration · Python · Kotlin (Android) · FastAPI · SQLite · Whisper · Gemma 4 (Ollama) · AES-256-GCM</sub>
 ### 03 · [Operator & Executor: Autonomous Web Agent with Human Approval](https://abhishek--singh.pages.dev/projects/operator-executor/)<br><sub>Autonomous agents · Python · Playwright · Chrome extension · Ollama (Qwen 3.5, Gemma 4) · SQLite</sub>
 ### 04 · [Engineer & Builder Team: Sandboxed Multi-Agent Coding Team](https://abhishek--singh.pages.dev/projects/engineer-builder-team/)<br><sub>Multi-agent coding · Claude, Codex and Gemini agents · Python bridge · bubblewrap · Landlock · Git</sub>
 
-**Performance, Compilers & Hardware**
+## Performance, Compilers & Hardware
 
 ### 05 · [GPU & CPU Performance Optimization for AI Workloads](https://abhishek--singh.pages.dev/projects/gpu-cpu-performance/)<br><sub>CUDA · Tensor Cores · C++ · OpenMP · AVX2 · NVIDIA Nsight · Intel VTune · Roofline</sub>
 ### 06 · [Systolic-Array GEMM Hardware Accelerator](https://abhishek--singh.pages.dev/projects/systolic-array-accelerator/)<br><sub>SystemVerilog · Python tiling compiler · cocotb · Verilator · Yosys · OpenROAD</sub>
 ### 07 · [LLVM 20 Loop Vectorization Analyzer](https://abhishek--singh.pages.dev/projects/llvm-loop-analyzer/)<br><sub>C++ · LLVM 20 compiler plugin · static analysis · lit · FileCheck</sub>
 
-**Robotics & Engineering Leadership**
+## Supply Chain Traceability & Data Engineering
 
-### 08 · [Vision-Language-Action Robot: Pick-and-Place from Plain English](https://abhishek--singh.pages.dev/projects/vla-pipeline/)<br><sub>Python · NVIDIA Isaac Sim · vision-language models · LoRA · OpenCV · Dobot Magician</sub>
-### 09 · [Design Lead & Team Co-Head · DD Robocon 2026 National Finals](https://abhishek--singh.pages.dev/projects/robocon/)<br><sub>Leadership · CAD · mechanism design · fabrication · robot integration · Jan to Jun 2026</sub>
-### 10 · [Robotics Builds: Computer Vision, ROS 2 & CAD](#builds)<br><sub>OpenCV · ROS 2 · Gazebo · CAD design (SolidWorks) · ESP32 · MQTT</sub>
+### 08 · [Supply Chain Event Graph: Item Trace, Batch Recall and Error Detection](https://abhishek--singh.pages.dev/projects/supply-chain-event-graph/)<br><sub>GS1 EPCIS 2.0 · Java 21 · Vert.x · PostgreSQL · Python · dbt · DuckDB · TypeScript</sub>
+
+## Robotics & Engineering Leadership
+
+### 09 · [Vision-Language-Action Robot: Pick-and-Place from Plain English](https://abhishek--singh.pages.dev/projects/vla-pipeline/)<br><sub>Python · NVIDIA Isaac Sim · vision-language models · LoRA · OpenCV · Dobot Magician</sub>
+### 10 · [Design Lead & Team Co-Head · DD Robocon 2026 National Finals](https://abhishek--singh.pages.dev/projects/robocon/)<br><sub>Leadership · CAD · mechanism design · fabrication · robot integration · Jan to Jun 2026</sub>
+### 11 · [Robotics Builds: Computer Vision, ROS 2 & CAD](#builds)<br><sub>OpenCV · ROS 2 · Gazebo · CAD design (SolidWorks) · ESP32 · MQTT</sub>
 
 ### [About Me](#whoami) · [Skills](#stack) · [Contact](#contact)
 
@@ -47,7 +51,9 @@
 
 <a id="master-control"></a>
 
-<a href="https://abhishek--singh.pages.dev/projects/master-control/"><picture><source media="(max-width: 700px)" srcset="assets/titles/01-link-tall.svg"><img src="assets/titles/01-link.svg" width="100%" alt="01 · Master Control: Secure Control Plane for Autonomous Agents. Click for the detailed view on my portfolio site"></picture></a>
+<a href="https://abhishek--singh.pages.dev/projects/master-control/"><picture><source media="(max-width: 700px)" srcset="assets/titles/01-block-tall.svg"><img src="assets/titles/01-block.svg" width="100%" alt="01 · Master Control: Secure Control Plane for Autonomous Agents. Click for the detailed view on my portfolio site"></picture></a>
+
+**[Project page on my portfolio site](https://abhishek--singh.pages.dev/projects/master-control/)**
 
 - **21 s from a request on the phone to the result**, with one control plane for three agent applications, on the web and in an Android app.
 - **0 of about 70 attack requests got through**, by checking identity, age and version of every request.
@@ -60,7 +66,9 @@
 
 <a id="voice-notes"></a>
 
-<a href="https://abhishek--singh.pages.dev/projects/ai-research-agent/"><picture><source media="(max-width: 700px)" srcset="assets/titles/02-link-tall.svg"><img src="assets/titles/02-link.svg" width="100%" alt="02 · Personal Assistant &amp; Journal: Voice-First Workspace with a Multi-Agent Research Team. Click for the detailed view on my portfolio site"></picture></a>
+<a href="https://abhishek--singh.pages.dev/projects/ai-research-agent/"><picture><source media="(max-width: 700px)" srcset="assets/titles/02-block-tall.svg"><img src="assets/titles/02-block.svg" width="100%" alt="02 · Personal Assistant &amp; Journal: Voice-First Workspace with a Multi-Agent Research Team. Click for the detailed view on my portfolio site"></picture></a>
+
+**[Project page on my portfolio site](https://abhishek--singh.pages.dev/projects/ai-research-agent/)**
 
 Turns speech into structured notes and cited research reports, with AI models that run on the user's own laptop.
 
@@ -75,7 +83,9 @@ Turns speech into structured notes and cited research reports, with AI models th
 
 <a id="operator"></a>
 
-<a href="https://abhishek--singh.pages.dev/projects/operator-executor/"><picture><source media="(max-width: 700px)" srcset="assets/titles/03-link-tall.svg"><img src="assets/titles/03-link.svg" width="100%" alt="03 · Operator &amp; Executor: Autonomous Web Agent with Human Approval. Click for the detailed view on my portfolio site"></picture></a>
+<a href="https://abhishek--singh.pages.dev/projects/operator-executor/"><picture><source media="(max-width: 700px)" srcset="assets/titles/03-block-tall.svg"><img src="assets/titles/03-block.svg" width="100%" alt="03 · Operator &amp; Executor: Autonomous Web Agent with Human Approval. Click for the detailed view on my portfolio site"></picture></a>
+
+**[Project page on my portfolio site](https://abhishek--singh.pages.dev/projects/operator-executor/)**
 
 - **24 of 25 decisions right** with a local model on an 8 GB GPU, by benchmarking three local models.
 - **The model proposes, code decides:** a policy engine allows a step, asks the user or refuses it.
@@ -88,7 +98,9 @@ Turns speech into structured notes and cited research reports, with AI models th
 
 <a id="engineer"></a>
 
-<a href="https://abhishek--singh.pages.dev/projects/engineer-builder-team/"><picture><source media="(max-width: 700px)" srcset="assets/titles/04-link-tall.svg"><img src="assets/titles/04-link.svg" width="100%" alt="04 · Engineer &amp; Builder Team: Sandboxed Multi-Agent Coding Team. Click for the detailed view on my portfolio site"></picture></a>
+<a href="https://abhishek--singh.pages.dev/projects/engineer-builder-team/"><picture><source media="(max-width: 700px)" srcset="assets/titles/04-block-tall.svg"><img src="assets/titles/04-block.svg" width="100%" alt="04 · Engineer &amp; Builder Team: Sandboxed Multi-Agent Coding Team. Click for the detailed view on my portfolio site"></picture></a>
+
+**[Project page on my portfolio site](https://abhishek--singh.pages.dev/projects/engineer-builder-team/)**
 
 - **9 of 9 attempts by an agent to approve its own work were blocked**, by a bridge that rejects every caller from inside the sandbox.
 - **Lead agent, workers and a reviewer** from Claude, Codex and Gemini turn an idea into tested code.
@@ -101,7 +113,9 @@ Turns speech into structured notes and cited research reports, with AI models th
 
 <a id="performance"></a>
 
-<a href="https://abhishek--singh.pages.dev/projects/gpu-cpu-performance/"><picture><source media="(max-width: 700px)" srcset="assets/titles/05-link-tall.svg"><img src="assets/titles/05-link.svg" width="100%" alt="05 · GPU &amp; CPU Performance Optimization for AI Workloads. Click for the detailed view on my portfolio site"></picture></a>
+<a href="https://abhishek--singh.pages.dev/projects/gpu-cpu-performance/"><picture><source media="(max-width: 700px)" srcset="assets/titles/05-block-tall.svg"><img src="assets/titles/05-block.svg" width="100%" alt="05 · GPU &amp; CPU Performance Optimization for AI Workloads. Click for the detailed view on my portfolio site"></picture></a>
+
+**[Project page on my portfolio site](https://abhishek--singh.pages.dev/projects/gpu-cpu-performance/)** &nbsp;·&nbsp; **[Code on GitHub](https://github.com/Fe3w/GPU-CPU-Performance-Profiling_and-Optimization)**
 
 - **49.4× faster GPU attention** (51.9 → 1.051 ms) than a naive CUDA kernel, by removing one measured bottleneck at a time.
 - **137× faster CPU matrix multiply** than one thread at `-O0` (113× over `-O2`), mostly from blocking and threads (31.4×).
@@ -110,13 +124,13 @@ Turns speech into structured notes and cited research reports, with AI models th
 
 <a href="https://abhishek--singh.pages.dev/projects/gpu-cpu-performance/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/media/gpu-platform-dark.svg"><source media="(max-width: 700px)" srcset="assets/media/gpu-platform.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/media/gpu-platform-dark.svg"><img src="assets/media/gpu-platform.svg" width="100%" alt="Test platform: the laptop's CPU and GPU with their memory levels and measured limits"></picture></a>
 
-Code: [github.com/Fe3w/GPU-CPU-Performance-Profiling_and-Optimization](https://github.com/Fe3w/GPU-CPU-Performance-Profiling_and-Optimization)
-
 ---
 
 <a id="accelerator"></a>
 
-<a href="https://abhishek--singh.pages.dev/projects/systolic-array-accelerator/"><picture><source media="(max-width: 700px)" srcset="assets/titles/06-link-tall.svg"><img src="assets/titles/06-link.svg" width="100%" alt="06 · Systolic-Array GEMM Hardware Accelerator. Click for the detailed view on my portfolio site"></picture></a>
+<a href="https://abhishek--singh.pages.dev/projects/systolic-array-accelerator/"><picture><source media="(max-width: 700px)" srcset="assets/titles/06-block-tall.svg"><img src="assets/titles/06-block.svg" width="100%" alt="06 · Systolic-Array GEMM Hardware Accelerator. Click for the detailed view on my portfolio site"></picture></a>
+
+**[Project page on my portfolio site](https://abhishek--singh.pages.dev/projects/systolic-array-accelerator/)** &nbsp;·&nbsp; **[Code on GitHub](https://github.com/Fe3w/systolic-array-gemm-accelerator)**
 
 - **1,000 of 1,000 random matrix multiplies bit-exact** with NumPy in RTL simulation, on an 8×8 int8 array with its own tiling compiler.
 - **1.77× fewer cycles** and utilization 0.44 → 0.78, by double buffering.
@@ -129,13 +143,13 @@ Code: [github.com/Fe3w/GPU-CPU-Performance-Profiling_and-Optimization](https://g
 
 <a href="https://abhishek--singh.pages.dev/projects/systolic-array-accelerator/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/media/sysarray-architecture-dark.svg"><source media="(max-width: 700px)" srcset="assets/media/sysarray-architecture.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/media/sysarray-architecture-dark.svg"><img src="assets/media/sysarray-architecture.svg" width="100%" alt="Accelerator architecture: tiling compiler, controller, DMA, buffers, 8 by 8 array and accumulator"></picture></a>
 
-Code: [github.com/Fe3w/systolic-array-gemm-accelerator](https://github.com/Fe3w/systolic-array-gemm-accelerator)
-
 ---
 
 <a id="compilers"></a>
 
-<a href="https://abhishek--singh.pages.dev/projects/llvm-loop-analyzer/"><picture><source media="(max-width: 700px)" srcset="assets/titles/07-link-tall.svg"><img src="assets/titles/07-link.svg" width="100%" alt="07 · LLVM 20 Loop Vectorization Analyzer. Click for the detailed view on my portfolio site"></picture></a>
+<a href="https://abhishek--singh.pages.dev/projects/llvm-loop-analyzer/"><picture><source media="(max-width: 700px)" srcset="assets/titles/07-block-tall.svg"><img src="assets/titles/07-block.svg" width="100%" alt="07 · LLVM 20 Loop Vectorization Analyzer. Click for the detailed view on my portfolio site"></picture></a>
+
+**[Project page on my portfolio site](https://abhishek--singh.pages.dev/projects/llvm-loop-analyzer/)** &nbsp;·&nbsp; **[Code on GitHub](https://github.com/Fe3w/Loop-Vectorization-Analyzer)**
 
 - **93.3% agreement with LLVM** (same verdict on 168 of 180 mostly held-out loops, x86-64), from a compiler plugin with 13 rules.
 - **13 of 14 suggested fixes** make LLVM vectorize the loop.
@@ -148,13 +162,32 @@ Code: [github.com/Fe3w/systolic-array-gemm-accelerator](https://github.com/Fe3w/
 
 <a href="https://abhishek--singh.pages.dev/projects/llvm-loop-analyzer/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/media/lva-pipeline-dark.svg"><source media="(max-width: 700px)" srcset="assets/media/lva-pipeline.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/media/lva-pipeline-dark.svg"><img src="assets/media/lva-pipeline.svg" width="100%" alt="How the analyzer works inside clang: rules, diagnosis, repair pass and comparison with LLVM"></picture></a>
 
-Code: [github.com/Fe3w/Loop-Vectorization-Analyzer](https://github.com/Fe3w/Loop-Vectorization-Analyzer)
+---
+
+<a id="supply-chain"></a>
+
+<a href="https://abhishek--singh.pages.dev/projects/supply-chain-event-graph/"><picture><source media="(max-width: 700px)" srcset="assets/titles/08-block-tall.svg"><img src="assets/titles/08-block.svg" width="100%" alt="08 · Supply Chain Event Graph: Item Trace, Batch Recall and Error Detection. Click for the detailed view on my portfolio site"></picture></a>
+
+**[Open the live site](https://supply-chain-event-graph.abhishekp135531.workers.dev/)** &nbsp;·&nbsp; **[Project page on my portfolio site](https://abhishek--singh.pages.dev/projects/supply-chain-event-graph/)**
+
+- **94.6% of planted errors found**, with 96.4% of alarms right, by seven SQL rules on synthetic data kept out of tuning.
+- **359 of 360 batteries of a faulty batch located**, against 15 from their own scans, by following each phone, case and pallet.
+- **0 differences between two implementations** across 85,978 recalled items: a Java 21 service and SQL in the browser, compared by an automated test.
+- **Movement map of India:** close a site, block a road or lose a scan in the simulation, and see which packages it holds up.
+
+<p align="center"><a href="https://supply-chain-event-graph.abhishekp135531.workers.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/media/supply-chain-map-dark.webp"><img src="assets/media/supply-chain-map.webp" width="560" alt="Animation of the movement map: packages move between Indian cities, then a site closes and the packages it holds up turn red"></picture></a></p>
+
+<p align="center"><sub><b>Simulated packages on the map.</b> A site closes, and the packages it holds up turn red</sub></p>
+
+<a href="https://abhishek--singh.pages.dev/projects/supply-chain-event-graph/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/media/supply-chain-architecture-tall-dark.svg"><source media="(max-width: 700px)" srcset="assets/media/supply-chain-architecture-tall.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/media/supply-chain-architecture-dark.svg"><img src="assets/media/supply-chain-architecture.svg" width="100%" alt="System architecture: a Python generator feeds a dbt and DuckDB pipeline and a Java service with PostgreSQL; the website runs its database in the browser, and two tests compare the results"></picture></a>
 
 ---
 
 <a id="autonomy"></a>
 
-<a href="https://abhishek--singh.pages.dev/projects/vla-pipeline/"><picture><source media="(max-width: 700px)" srcset="assets/titles/08-link-tall.svg"><img src="assets/titles/08-link.svg" width="100%" alt="08 · Vision-Language-Action Robot: Pick-and-Place from Plain English. Click for the detailed view on my portfolio site"></picture></a>
+<a href="https://abhishek--singh.pages.dev/projects/vla-pipeline/"><picture><source media="(max-width: 700px)" srcset="assets/titles/09-block-tall.svg"><img src="assets/titles/09-block.svg" width="100%" alt="09 · Vision-Language-Action Robot: Pick-and-Place from Plain English. Click for the detailed view on my portfolio site"></picture></a>
+
+**[Project page on my portfolio site](https://abhishek--singh.pages.dev/projects/vla-pipeline/)** &nbsp;·&nbsp; **[Code on GitHub](https://github.com/Fe3w/dobot-vlm-vla-pick-place)**
 
 - **40 s → under 8 s per decision** (timed averages), by distilling leading vision-language models into LoRA fine-tuned local Qwen models.
 - **Plain English to a checked move:** the model picks numbered objects, geometry finds the points, NVIDIA Isaac Sim tests the path.
@@ -167,13 +200,13 @@ Code: [github.com/Fe3w/Loop-Vectorization-Analyzer](https://github.com/Fe3w/Loop
 
 <a href="https://abhishek--singh.pages.dev/projects/vla-pipeline/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/media/vla-architecture-dark.svg"><source media="(max-width: 700px)" srcset="assets/media/vla-architecture.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/media/vla-architecture-dark.svg"><img src="assets/media/vla-architecture.svg" width="100%" alt="Architecture: the model decides what to pick, geometry and simulation check the move, then the path goes to the arm's interface"></picture></a>
 
-Code: [github.com/Fe3w/dobot-vlm-vla-pick-place](https://github.com/Fe3w/dobot-vlm-vla-pick-place)
-
 ---
 
 <a id="leadership"></a>
 
-<a href="https://abhishek--singh.pages.dev/projects/robocon/"><picture><source media="(max-width: 700px)" srcset="assets/titles/09-link-tall.svg"><img src="assets/titles/09-link.svg" width="100%" alt="09 · Design Lead &amp; Team Co-Head · DD Robocon 2026 National Finals. Click for the detailed view on my portfolio site"></picture></a>
+<a href="https://abhishek--singh.pages.dev/projects/robocon/"><picture><source media="(max-width: 700px)" srcset="assets/titles/10-block-tall.svg"><img src="assets/titles/10-block.svg" width="100%" alt="10 · Design Lead &amp; Team Co-Head · DD Robocon 2026 National Finals. Click for the detailed view on my portfolio site"></picture></a>
+
+**[Project page on my portfolio site](https://abhishek--singh.pages.dev/projects/robocon/)**
 
 - **National Finals at IIT Delhi**, one of 39 institutions, after 90/100 in Stage 1.
 - **Design Lead:** led about 10 designers through 9 major design iterations of two robots (25 kg and 20 kg).
@@ -186,10 +219,9 @@ Code: [github.com/Fe3w/dobot-vlm-vla-pick-place](https://github.com/Fe3w/dobot-v
 
 <a id="builds"></a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/titles/10-dark.svg">
-  <img src="assets/titles/10-light.svg" width="100%" alt="10 · Robotics Builds: Computer Vision, ROS 2 & CAD">
-</picture>
+<picture><source media="(max-width: 700px)" srcset="assets/titles/11-block-tall.svg"><img src="assets/titles/11-block.svg" width="100%" alt="11 · Robotics Builds: Computer Vision, ROS 2 &amp; CAD"></picture>
+
+**[TurtleBot3 code on GitHub](https://github.com/Fe3w/Pepermint_task1_abhishek)**
 
 #### Gesture-Controlled Robotic Hand (Computer Vision)
 **3D-printed** hand driven by real-time **OpenCV/MediaPipe hand tracking**. Commands stream over **MQTT** to an **ESP32** in **under 100 ms**. I wrote the **ESP32 subscriber firmware** and made **CAD** changes for mechanical alignment.
@@ -231,8 +263,8 @@ https://github.com/user-attachments/assets/fcea9351-c6b0-4003-a7d3-23be096ce114
 <a id="whoami"></a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/titles/11-dark.svg">
-  <img src="assets/titles/11-light.svg" width="100%" alt="11 · About Me">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titles/12-dark.svg">
+  <img src="assets/titles/12-light.svg" width="100%" alt="12 · About Me">
 </picture>
 
 **Software Engineer Intern at TraceLink, Pune**, in Product Development. I build **applied-AI systems**, from **system design** to the **GPU kernels and compilers** that make them fast. B.Tech in Robotics & Automation (Honors in **Embedded Systems**, class of 2027) from Symbiosis Institute of Technology, Pune.
@@ -288,8 +320,8 @@ B.Tech, Robotics & Automation Engineering (Honors: **Embedded Systems**) · CGPA
 <a id="stack"></a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/titles/12-dark.svg">
-  <img src="assets/titles/12-light.svg" width="100%" alt="12 · Skills">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titles/13-dark.svg">
+  <img src="assets/titles/13-light.svg" width="100%" alt="13 · Skills">
 </picture>
 
 | Area | Skills |
@@ -309,8 +341,8 @@ B.Tech, Robotics & Automation Engineering (Honors: **Embedded Systems**) · CGPA
 <a id="contact"></a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/titles/13-dark.svg">
-  <img src="assets/titles/13-light.svg" width="100%" alt="13 · Contact">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titles/14-dark.svg">
+  <img src="assets/titles/14-light.svg" width="100%" alt="14 · Contact">
 </picture>
 
 <div align="center">
